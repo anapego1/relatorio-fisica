@@ -241,3 +241,6 @@ header nav a:hover {
         transform: translateY(11px);
     }
 }
+.hero-visual {
+    background-color: red !important;
+}
