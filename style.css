@@ -15,3 +15,48 @@
     --texto: #F3F5F8;
     --texto-secundario: #AAB8CA;
 }
+
+/* CABEÇALHO */
+header {
+    width: 100%;
+    height: 85px;
+    padding: 0 8%;
+    background-color: #101D32;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid rgba(66, 183, 197, 0.2);
+}
+
+/* LOGO */
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #F3F5F8;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #42B7C5;
+}
+
+/* NAVEGAÇÃO */
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #AAB8CA;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #42B7C5;
+}
