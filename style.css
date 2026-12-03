@@ -1,0 +1,17 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PALETA DO PHYSICS LAB */
+:root {
+    --fundo: #0B1424;
+    --fundo-secundario: #101D32;
+    --cartao: #17263D;
+    --destaque: #42B7C5;
+    --texto: #F3F5F8;
+    --texto-secundario: #AAB8CA;
+}
