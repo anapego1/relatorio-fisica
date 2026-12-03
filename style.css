@@ -85,6 +85,10 @@ header {
 .hero h1 span {
     color: #42B7C5;
 }
+.hero h1 .titulo-inteiro {
+    display: inline-block;
+    white-space: nowrap;
+}
 
 .hero p {
     color: #AAB8CA;
