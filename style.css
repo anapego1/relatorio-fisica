@@ -30,6 +30,60 @@ header {
     border-bottom: 1px solid rgba(66, 183, 197, 0.2);
 }
 
+/* PRIMEIRA SEÇÃO */
+.hero {
+    min-height: 85vh;
+    padding: 80px 10%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background-color: #0B1424;
+}
+
+/* TEXTO DO DESTAQUE */
+.hero-texto {
+    max-width: 550px;
+}
+
+.etiqueta {
+    color: #42B7C5;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: #F3F5F8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 52px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #42B7C5;
+}
+
+.hero p {
+    color: #AAB8CA;
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ESPAÇO DA ANIMAÇÃO */
+.hero-visual {
+    width: 420px;
+    height: 420px;
+    background-color: #101D32;
+    border: 1px solid rgba(66, 183, 197, 0.2);
+    border-radius: 20px;
+}
+
+
 /* LOGO */
 .logo {
     font-family: 'Poppins', sans-serif;
