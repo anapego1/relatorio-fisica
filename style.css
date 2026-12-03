@@ -186,21 +186,19 @@ header nav a:hover {
 
 /* MOLA */
 .mola {
-    width: 55px;
+    width: 50px;
     height: 190px;
-    background: repeating-linear-gradient(
-        to bottom,
-        #AAB8CA 0px,
-        #42B7C5 4px,
-        #DCEAF5 7px,
-        #718CA8 10px,
-        transparent 12px,
-        transparent 18px
-    );
-
-    border-left: 3px solid #42B7C5;
-    border-right: 3px solid #42B7C5;
-
+    background:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0px,
+            transparent 7px,
+            #42B7C5 8px,
+            #DCEAF5 10px,
+            #718CA8 12px,
+            transparent 14px
+        );
+    border-radius: 50%;
     transform-origin: top center;
     animation: oscilar 2s ease-in-out infinite;
 }
@@ -240,4 +238,7 @@ header nav a:hover {
     50% {
         transform: translateY(11px);
     }
+}
+.hero-visual {
+    
 }
