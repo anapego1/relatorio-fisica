@@ -84,6 +84,8 @@ header {
 
 .hero h1 span {
     color: #42B7C5;
+    display: inline;
+}
 }
 .hero h1 .titulo-inteiro {
     display: inline-block;
