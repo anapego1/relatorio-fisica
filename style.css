@@ -148,3 +148,96 @@ header nav a {
 header nav a:hover {
     color: #42B7C5 !important;
 }
+
+/* ILUSTRAÇÃO MASSA-MOLA */
+.hero-visual {
+    flex: 1;
+    max-width: 420px;
+    height: 420px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.suporte {
+    width: 260px;
+    height: 350px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* BARRA SUPERIOR */
+.suporte::before {
+    content: "";
+    width: 250px;
+    height: 9px;
+    background: linear-gradient(
+        180deg, #DCEAF5, #718CA8, #263D59
+    );
+    border-radius: 5px;
+    box-shadow: 0 0 18px #42B7C555;
+}
+
+/* MOLA */
+.mola {
+    width: 55px;
+    height: 190px;
+    background: repeating-linear-gradient(
+        to bottom,
+        #AAB8CA 0px,
+        #42B7C5 4px,
+        #DCEAF5 7px,
+        #718CA8 10px,
+        transparent 12px,
+        transparent 18px
+    );
+
+    border-left: 3px solid #42B7C5;
+    border-right: 3px solid #42B7C5;
+
+    transform-origin: top center;
+    animation: oscilar 2s ease-in-out infinite;
+}
+
+/* MASSA */
+.peso {
+    width: 85px;
+    height: 75px;
+    margin-top: -2px;
+    border-radius: 7px;
+
+    background: linear-gradient(
+        135deg, #B9E8F2, #42B7C5, #193D60
+    );
+
+    border: 1px solid #8DEBFA;
+    box-shadow: 0 0 30px #42B7C555;
+    animation: pesoMovimento 2s ease-in-out infinite;
+}
+
+/* MOVIMENTO */
+@keyframes oscilar {
+    0%, 100% {
+        transform: scaleY(0.88);
+    }
+
+    50% {
+        transform: scaleY(1.12);
+    }
+}
+
+@keyframes pesoMovimento {
+    0%, 100% {
+        transform: translateY(-11px);
+    }
+
+    50% {
+        transform: translateY(11px);
+    }
+}
