@@ -5,19 +5,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MASSA-MOLA | Experimento de Física</title>
+
+    <title>PHYSICS LAB | Sistema Massa-Mola</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- CABEÇALHO -->
+
     <header>
+
         <div class="logo">
-            MASSA <span>MOLA</span>
+            PHYSICS <span>LAB</span>
         </div>
 
         <nav>
@@ -28,14 +31,18 @@
             <a href="#materiais">Materiais</a>
             <a href="#variaveis">Variáveis</a>
             <a href="#procedimento">Procedimento</a>
+            <a href="#resultados">Resultados</a>
         </nav>
+
     </header>
 
 
     <!-- INÍCIO -->
+
     <section id="inicio" class="hero">
 
         <div class="hero-texto">
+
             <span class="etiqueta">EXPERIMENTO DE FÍSICA</span>
 
             <h1>
@@ -43,53 +50,83 @@
             </h1>
 
             <p>
-                Estudo do movimento oscilatório
-                em um sistema massa-mola.
+                Estudo do movimento oscilatório em um sistema massa-mola.
+                Uma investigação experimental sobre os fatores que
+                influenciam o período de oscilação.
             </p>
+
         </div>
 
+
         <div class="hero-visual">
+
             <div class="suporte">
 
-                <svg class="mola" viewBox="0 0 100 190" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
-                            <stop offset="0%" stop-color="#263D59"/>
-                            <stop offset="35%" stop-color="#DCEAF5"/>
-                            <stop offset="65%" stop-color="#718CA8"/>
-                            <stop offset="100%" stop-color="#E5F7FA"/>
-                        </linearGradient>
-                    </defs>
+                <div class="conjunto-mola">
 
-                    <g fill="none" stroke="url(#metal)" stroke-width="5">
-                        <ellipse cx="50" cy="6" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="18" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="30" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="42" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="54" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="66" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="78" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="90" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="102" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="114" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="126" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="138" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="150" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="162" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="174" rx="30" ry="9"/>
-                        <ellipse cx="50" cy="186" rx="30" ry="9"/>
-                    </g>
-                </svg>
+                    <!-- MOLA HELICOIDAL -->
 
-                <div class="peso"></div>
+                    <svg class="mola"
+                         viewBox="0 0 100 190"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <defs>
+
+                            <linearGradient id="metal"
+                                x1="0" y1="0" x2="1" y2="0">
+
+                                <stop offset="0%" stop-color="#455D57"/>
+                                <stop offset="25%" stop-color="#B8C8C0"/>
+                                <stop offset="50%" stop-color="#F0F3EF"/>
+                                <stop offset="75%" stop-color="#829B91"/>
+                                <stop offset="100%" stop-color="#455D57"/>
+
+                            </linearGradient>
+
+                        </defs>
+
+                        <path
+                            d="
+                            M50 0
+                            C15 5, 15 10, 50 15
+                            C85 20, 85 25, 50 30
+                            C15 35, 15 40, 50 45
+                            C85 50, 85 55, 50 60
+                            C15 65, 15 70, 50 75
+                            C85 80, 85 85, 50 90
+                            C15 95, 15 100, 50 105
+                            C85 110, 85 115, 50 120
+                            C15 125, 15 130, 50 135
+                            C85 140, 85 145, 50 150
+                            C15 155, 15 160, 50 165
+                            C85 170, 85 175, 50 180
+                            C15 185, 15 188, 50 190
+                            "
+                            fill="none"
+                            stroke="url(#metal)"
+                            stroke-width="6"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+
+                    </svg>
+
+
+                    <!-- MASSA -->
+
+                    <div class="peso"></div>
+
+                </div>
 
             </div>
+
         </div>
 
     </section>
 
 
     <!-- A. INTRODUÇÃO -->
+
     <section id="introducao" class="secao">
 
         <div class="secao-conteudo">
@@ -118,6 +155,7 @@
             </p>
 
             <div class="pergunta-investigativa">
+
                 <span>Pergunta investigativa</span>
 
                 <h3>
@@ -125,6 +163,7 @@
                     e a amplitude inicial de soltura influenciam o período
                     de oscilação de um sistema massa-mola?
                 </h3>
+
             </div>
 
             <p>
@@ -142,7 +181,8 @@
     </section>
 
 
-    <!-- B. MOVIMENTO HARMÔNICO SIMPLES -->
+    <!-- B. FUNDAMENTAÇÃO TEÓRICA -->
+
     <section id="mhs" class="secao">
 
         <div class="secao-conteudo">
@@ -184,7 +224,6 @@
                 <li>x = deslocamento em relação à posição de equilíbrio (m).</li>
             </ul>
 
-
             <h3>Período de Oscilação (T)</h3>
 
             <p>
@@ -210,7 +249,6 @@
                 A equação demonstra que, mantendo a mesma mola, o período
                 aumenta conforme a massa suspensa aumenta.
             </p>
-
 
             <h3>Linearização da Equação para Análise Gráfica</h3>
 
@@ -244,7 +282,6 @@
                 k = 4π²/a
             </div>
 
-
             <h3>Determinação experimental da constante elástica</h3>
 
             <p>
@@ -261,7 +298,6 @@
                 comparando os resultados experimentais com o modelo
                 teórico do Movimento Harmônico Simples.
             </p>
-
 
             <h3>Limitações do experimento</h3>
 
@@ -292,6 +328,7 @@
 
 
     <!-- C. ARRANJO EXPERIMENTAL -->
+
     <section id="arranjo" class="secao">
 
         <div class="secao-conteudo">
@@ -329,7 +366,6 @@
             <h3>Diagrama do aparato experimental</h3>
 
             <div class="diagrama">
-                <!-- Inserir aqui o diagrama do aparato experimental -->
                 <p>Diagrama do aparato experimental</p>
             </div>
 
@@ -339,6 +375,7 @@
 
 
     <!-- D. MATERIAIS -->
+
     <section id="materiais" class="secao">
 
         <div class="secao-conteudo">
@@ -358,7 +395,6 @@
                 <li>Cronômetro digital.</li>
             </ul>
 
-
             <h3>D.1 — Descrição da montagem experimental</h3>
 
             <p>
@@ -374,6 +410,7 @@
 
 
     <!-- E. VARIÁVEIS DO EXPERIMENTO -->
+
     <section id="variaveis" class="secao">
 
         <div class="secao-conteudo">
@@ -385,6 +422,7 @@
             <div class="tabela-variaveis">
 
                 <div class="variavel-coluna">
+
                     <h3>Variável independente</h3>
 
                     <ul>
@@ -392,17 +430,19 @@
                         <li>Etapa 2: constante elástica da mola (k);</li>
                         <li>Etapa 3: amplitude inicial de soltura.</li>
                     </ul>
+
                 </div>
 
                 <div class="variavel-coluna">
+
                     <h3>Variável dependente</h3>
 
-                    <p>
-                        Período de oscilação (T).
-                    </p>
+                    <p>Período de oscilação (T).</p>
+
                 </div>
 
                 <div class="variavel-coluna">
+
                     <h3>Variáveis controladas</h3>
 
                     <ul>
@@ -410,6 +450,7 @@
                         <li>Etapa 2: massa suspensa (m) e amplitude inicial;</li>
                         <li>Etapa 3: massa suspensa (m) e constante elástica da mola (k).</li>
                     </ul>
+
                 </div>
 
             </div>
@@ -420,6 +461,7 @@
 
 
     <!-- F. PROCEDIMENTO EXPERIMENTAL -->
+
     <section id="procedimento" class="secao">
 
         <div class="secao-conteudo">
@@ -427,7 +469,6 @@
             <span class="etiqueta">F — PROCEDIMENTO EXPERIMENTAL</span>
 
             <h2>Procedimento Experimental</h2>
-
 
             <h3>F.1 — Preparação</h3>
 
@@ -439,7 +480,6 @@
                 organizadas para serem acopladas à extremidade inferior
                 da mola durante a realização das medições.
             </p>
-
 
             <h3>F.2 — Coleta de dados</h3>
 
@@ -454,7 +494,6 @@
                 comparar os períodos de oscilação em função da
                 massa adicionada.
             </p>
-
 
             <h3>F.3 — Precauções e segurança</h3>
 
@@ -480,7 +519,142 @@
     </section>
 
 
+    <!-- G. RESULTADOS EXPERIMENTAIS -->
+
+    <section id="resultados" class="secao">
+
+        <div class="secao-conteudo">
+
+            <span class="etiqueta">G — RESULTADOS EXPERIMENTAIS</span>
+
+            <h2>Resultados e Análise Gráfica</h2>
+
+            <p>
+                Os dados obtidos durante a prática experimental foram
+                organizados em gráficos para analisar o comportamento
+                do período de oscilação diante das alterações nas
+                condições do sistema massa-mola.
+            </p>
+
+
+            <!-- ANÁLISE DA CONSTANTE ELÁSTICA -->
+
+            <div class="grupo-graficos">
+
+                <span class="etiqueta">ANÁLISE DA CONSTANTE ELÁSTICA</span>
+
+                <h3>Influência da constante elástica</h3>
+
+                <p>
+                    Nesta análise, são apresentadas as relações entre
+                    o período médio, o período quadrático e a constante
+                    elástica das molas utilizadas.
+                </p>
+
+                <div class="graficos-grid">
+
+                    <div class="grafico-card">
+
+                        <h3>Período médio (T) × Constante elástica (k)</h3>
+
+                        <img
+                            class="grafico-imagem"
+                            src="imagens/grafico-periodo-constante.png"
+                            alt="Gráfico do período médio em função da constante elástica"
+                        >
+
+                        <p class="grafico-legenda">
+                            Relação entre o período médio de oscilação
+                            e a constante elástica da mola.
+                        </p>
+
+                    </div>
+
+
+                    <div class="grafico-card">
+
+                        <h3>Período quadrático (T²) × Razão inversa (1/k)</h3>
+
+                        <img
+                            class="grafico-imagem"
+                            src="imagens/grafico-periodo-inverso.png"
+                            alt="Gráfico do período quadrático em função da razão inversa da constante elástica"
+                        >
+
+                        <p class="grafico-legenda">
+                            Relação entre o quadrado do período e o
+                            inverso da constante elástica.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ANÁLISE DA MASSA -->
+
+            <div class="grupo-graficos">
+
+                <span class="etiqueta">ANÁLISE DA MASSA</span>
+
+                <h3>Influência da massa suspensa</h3>
+
+                <p>
+                    Os gráficos seguintes apresentam o comportamento
+                    do período de oscilação em função da massa suspensa,
+                    permitindo observar a relação entre essas grandezas.
+                </p>
+
+                <div class="graficos-grid">
+
+                    <div class="grafico-card">
+
+                        <h3>Período quadrático (T²) × Massa (m)</h3>
+
+                        <img
+                            class="grafico-imagem"
+                            src="imagens/grafico-periodo-massa-quadratico.png"
+                            alt="Gráfico do período quadrático em função da massa"
+                        >
+
+                        <p class="grafico-legenda">
+                            Relação linear entre o quadrado do período
+                            e a massa suspensa.
+                        </p>
+
+                    </div>
+
+
+                    <div class="grafico-card">
+
+                        <h3>Período médio (T) × Massa (m)</h3>
+
+                        <img
+                            class="grafico-imagem"
+                            src="imagens/grafico-periodo-massa.png"
+                            alt="Gráfico do período médio em função da massa"
+                        >
+
+                        <p class="grafico-legenda">
+                            Comportamento do período médio conforme
+                            a massa suspensa é alterada.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
     <script src="script.js"></script>
 
 </body>
+
 </html>
