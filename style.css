@@ -15,6 +15,7 @@
     --cartao: #FFFFFF;
     --azul: #263A4A;
     --verde: #A6B8B0;
+    --verde-escuro: #71877E;
     --grafite: #343B40;
     --texto-secundario: #737A7B;
     --linha: #DADBD5;
@@ -65,13 +66,13 @@ header {
 header nav {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 25px;
 }
 
 header nav a {
     color: var(--texto-secundario);
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
     transition: 0.3s;
 }
@@ -163,7 +164,8 @@ header nav a:hover {
 .suporte::before {
     content: "";
     width: 250px;
-    height: 9px;
+    height: 10px;
+    flex-shrink: 0;
 
     background: linear-gradient(
         180deg,
@@ -174,37 +176,42 @@ header nav a:hover {
 
     border-radius: 5px;
     box-shadow: 0 5px 12px #263A4A20;
+
+    position: relative;
+    z-index: 2;
 }
 
-/* Mola */
+/* Estrutura que mantém mola e massa juntas */
+
+.conjunto-mola {
+    width: 100px;
+    height: 260px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    transform-origin: top center;
+    animation: sistemaOscilar 2.5s ease-in-out infinite;
+}
+
+/* Mola helicoidal */
 
 .mola {
-    width: 50px;
+    width: 80px;
     height: 190px;
-
-    background: repeating-linear-gradient(
-        135deg,
-        transparent 0px,
-        transparent 7px,
-        #829B91 8px,
-        #E0E7E0 10px,
-        #71877E 12px,
-        transparent 14px
-    );
-
-    border-radius: 50%;
-    transform-origin: top center;
-    animation: oscilar 2s ease-in-out infinite;
+    overflow: visible;
+    flex-shrink: 0;
 }
 
 /* Massa */
 
 .peso {
     width: 85px;
-    height: 75px;
-    margin-top: -2px;
+    height: 70px;
+    margin-top: 0;
 
-    border-radius: 7px;
+    border-radius: 8px;
 
     background: linear-gradient(
         135deg,
@@ -214,33 +221,54 @@ header nav a:hover {
     );
 
     border: 1px solid #71877E;
-    box-shadow: 0 8px 20px #263A4A25;
+    box-shadow: 0 8px 20px #263A4A30;
 
-    animation: pesoMovimento 2s ease-in-out infinite;
+    position: relative;
+}
+
+/* Brilho da massa */
+
+.peso::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 8px;
+
+    width: 12px;
+    height: 48px;
+
+    background: #FFFFFF35;
+    border-radius: 5px;
+}
+
+/* Base da massa */
+
+.peso::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 12px;
+
+    width: 60px;
+    height: 5px;
+
+    background: #344D46;
+    border-radius: 0 0 5px 5px;
 }
 
 
 /* =========================================
-   5. ANIMAÇÕES
+   5. ANIMAÇÃO DA MOLA
 ========================================= */
 
-@keyframes oscilar {
+@keyframes sistemaOscilar {
+
     0%, 100% {
-        transform: scaleY(0.88);
+        transform: translateY(-8px);
     }
 
     50% {
-        transform: scaleY(1.12);
-    }
-}
-
-@keyframes pesoMovimento {
-    0%, 100% {
-        transform: translateY(-11px);
-    }
-
-    50% {
-        transform: translateY(11px);
+        transform: translateY(12px);
     }
 }
 
@@ -265,8 +293,6 @@ header nav a:hover {
     margin: 0 auto;
 }
 
-/* Títulos principais */
-
 .secao h2 {
     color: var(--azul);
     font-family: 'Manrope', sans-serif;
@@ -279,8 +305,6 @@ header nav a:hover {
 .secao h2 span {
     color: #829B91;
 }
-
-/* Subtítulos */
 
 .secao h3 {
     color: var(--azul);
@@ -298,8 +322,6 @@ header nav a:hover {
     margin: 25px 0 12px;
 }
 
-/* Parágrafos */
-
 .secao p {
     color: var(--grafite);
     font-size: 16px;
@@ -307,8 +329,6 @@ header nav a:hover {
     margin-bottom: 20px;
     text-align: justify;
 }
-
-/* Listas */
 
 .secao ul,
 .secao ol {
@@ -429,7 +449,66 @@ header nav a:hover {
 
 
 /* =========================================
-   11. RESPONSIVIDADE
+   11. RESULTADOS E GRÁFICOS
+========================================= */
+
+.grupo-graficos {
+    margin-top: 50px;
+}
+
+.grupo-graficos > p {
+    max-width: 800px;
+}
+
+.graficos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.grafico-card {
+    min-width: 0;
+    padding: 22px;
+
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 9px;
+
+    box-shadow: 0 5px 20px #263A4A08;
+    transition: 0.3s;
+}
+
+.grafico-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #263A4A12;
+}
+
+.grafico-card h3 {
+    margin: 0 0 18px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.grafico-imagem {
+    width: 100%;
+    display: block;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.grafico-legenda {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 15px;
+    text-align: left;
+}
+
+
+/* =========================================
+   12. RESPONSIVIDADE
 ========================================= */
 
 @media (max-width: 900px) {
@@ -456,6 +535,10 @@ header nav a:hover {
     }
 
     .tabela-variaveis {
+        grid-template-columns: 1fr;
+    }
+
+    .graficos-grid {
         grid-template-columns: 1fr;
     }
 }
@@ -497,6 +580,10 @@ header nav a:hover {
         border-radius: 12px;
     }
 
+    .suporte {
+        transform: scale(0.85);
+    }
+
     .secao {
         padding: 65px 7%;
     }
@@ -519,5 +606,26 @@ header nav a:hover {
 
     .formula {
         font-size: 15px;
+    }
+
+    .grafico-card {
+        padding: 15px;
+    }
+}
+
+
+/* =========================================
+   13. ACESSIBILIDADE
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
     }
 }
