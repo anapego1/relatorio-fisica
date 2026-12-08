@@ -43,12 +43,11 @@ header {
     min-height: 85px;
     padding: 0 8%;
     background-color: var(--fundo);
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     border-bottom: 1px solid var(--linha);
+    gap: 20px;
 }
 
 .logo {
@@ -66,7 +65,8 @@ header {
 header nav {
     display: flex;
     align-items: center;
-    gap: 25px;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 header nav a {
@@ -89,12 +89,10 @@ header nav a:hover {
 .hero {
     min-height: 85vh;
     padding: 90px 10%;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 60px;
-
     background-color: var(--fundo);
 }
 
@@ -140,11 +138,9 @@ header nav a:hover {
     flex: 1;
     max-width: 420px;
     height: 420px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     background-color: var(--fundo-secundario);
     border-radius: 50%;
 }
@@ -153,49 +149,37 @@ header nav a:hover {
     width: 260px;
     height: 350px;
     position: relative;
-
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-
-/* Barra superior */
 
 .suporte::before {
     content: "";
     width: 250px;
     height: 10px;
     flex-shrink: 0;
-
     background: linear-gradient(
         180deg,
         #D7DCD8,
         #82918C,
         #455A59
     );
-
     border-radius: 5px;
     box-shadow: 0 5px 12px #263A4A20;
-
     position: relative;
     z-index: 2;
 }
 
-/* Estrutura que mantém mola e massa juntas */
-
 .conjunto-mola {
     width: 100px;
     height: 260px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
-
     transform-origin: top center;
     animation: sistemaOscilar 2.5s ease-in-out infinite;
 }
-
-/* Mola helicoidal */
 
 .mola {
     width: 80px;
@@ -204,54 +188,40 @@ header nav a:hover {
     flex-shrink: 0;
 }
 
-/* Massa */
-
 .peso {
     width: 85px;
     height: 70px;
     margin-top: 0;
-
     border-radius: 8px;
-
     background: linear-gradient(
         135deg,
         #D7E0D9,
         #829B91,
         #455D57
     );
-
     border: 1px solid #71877E;
     box-shadow: 0 8px 20px #263A4A30;
-
     position: relative;
 }
-
-/* Brilho da massa */
 
 .peso::before {
     content: "";
     position: absolute;
     top: 8px;
     left: 8px;
-
     width: 12px;
     height: 48px;
-
     background: #FFFFFF35;
     border-radius: 5px;
 }
-
-/* Base da massa */
 
 .peso::after {
     content: "";
     position: absolute;
     bottom: -5px;
     left: 12px;
-
     width: 60px;
     height: 5px;
-
     background: #344D46;
     border-radius: 0 0 5px 5px;
 }
@@ -262,7 +232,6 @@ header nav a:hover {
 ========================================= */
 
 @keyframes sistemaOscilar {
-
     0%, 100% {
         transform: translateY(-8px);
     }
@@ -355,18 +324,24 @@ header nav a:hover {
 .pergunta-investigativa {
     margin: 40px 0;
     padding: 28px 32px;
-
     background-color: var(--cartao);
     border-left: 4px solid #829B91;
     border-radius: 5px;
     box-shadow: 0 5px 20px #263A4A08;
 }
 
-.pergunta-investigativa p {
-    color: var(--azul);
-    font-size: 17px;
+.pergunta-investigativa span {
+    color: var(--verde-escuro);
+    font-size: 12px;
     font-weight: 700;
-    margin: 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.pergunta-investigativa h3 {
+    color: var(--azul);
+    font-size: 19px;
+    margin: 12px 0 0;
 }
 
 
@@ -377,16 +352,13 @@ header nav a:hover {
 .formula {
     margin: 30px 0;
     padding: 25px;
-
     background-color: var(--cartao);
     border: 1px solid var(--linha);
     border-radius: 6px;
-
     color: var(--azul);
     font-family: 'IBM Plex Mono', monospace;
     font-size: 19px;
     text-align: center;
-
     overflow-x: auto;
 }
 
@@ -400,11 +372,9 @@ header nav a:hover {
     min-height: 280px;
     margin: 35px 0;
     padding: 30px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     background-color: var(--cartao);
     border: 1px solid var(--linha);
     border-radius: 8px;
@@ -424,11 +394,9 @@ header nav a:hover {
 
 .variavel-coluna {
     padding: 28px;
-
     background-color: var(--cartao);
     border: 1px solid var(--linha);
     border-radius: 8px;
-
     transition: 0.3s;
 }
 
@@ -453,11 +421,20 @@ header nav a:hover {
 ========================================= */
 
 .grupo-graficos {
-    margin-top: 50px;
+    margin-top: 65px;
+}
+
+.grupo-graficos > .etiqueta {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.grupo-graficos > h3 {
+    margin-top: 10px;
 }
 
 .grupo-graficos > p {
-    max-width: 800px;
+    max-width: 850px;
 }
 
 .graficos-grid {
@@ -465,16 +442,18 @@ header nav a:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
     margin-top: 30px;
+    align-items: stretch;
 }
+
+
+/* Cartões */
 
 .grafico-card {
     min-width: 0;
-    padding: 22px;
-
+    padding: 25px;
     background-color: var(--cartao);
     border: 1px solid var(--linha);
-    border-radius: 9px;
-
+    border-radius: 10px;
     box-shadow: 0 5px 20px #263A4A08;
     transition: 0.3s;
 }
@@ -485,40 +464,95 @@ header nav a:hover {
 }
 
 .grafico-card h3 {
-    margin: 0 0 18px;
+    margin: 0 0 20px;
     font-size: 17px;
     line-height: 1.5;
 }
 
+
+/* Imagens dos gráficos e tabelas */
+
+.grafico-card img,
 .grafico-imagem {
     width: 100%;
-    display: block;
+    max-width: 100%;
     height: auto;
+    display: block;
     object-fit: contain;
-    border-radius: 5px;
+    border-radius: 6px;
+    margin: 0 auto;
 }
 
+
+/* Legendas */
+
 .grafico-legenda {
-    color: var(--texto-secundario);
-    font-size: 13px;
-    line-height: 1.7;
-    margin-top: 15px;
-    text-align: left;
+    color: var(--texto-secundario) !important;
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+    margin-top: 18px !important;
+    margin-bottom: 0 !important;
+    text-align: left !important;
 }
 
 
 /* =========================================
-   12. RESPONSIVIDADE
+   12. TABELAS EXPERIMENTAIS
+========================================= */
+
+.grafico-card img[alt*="tabela"],
+.grafico-card img[alt*="Tabela"] {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   13. VÍDEO EXPERIMENTAL
+========================================= */
+
+.grafico-card video {
+    width: 100%;
+    max-height: 550px;
+    display: block;
+    background-color: #1B252C;
+    border-radius: 9px;
+    object-fit: contain;
+}
+
+.grafico-card video:focus {
+    outline: 2px solid var(--verde-escuro);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   14. REGISTROS FOTOGRÁFICOS
+========================================= */
+
+.grupo-graficos .grafico-card img {
+    transition: 0.3s;
+}
+
+.grupo-graficos .grafico-card img:hover {
+    opacity: 0.96;
+}
+
+
+/* =========================================
+   15. RESPONSIVIDADE
 ========================================= */
 
 @media (max-width: 900px) {
 
     header {
-        padding: 0 5%;
+        padding: 20px 5%;
+        flex-wrap: wrap;
     }
 
     header nav {
-        gap: 15px;
+        gap: 12px 15px;
     }
 
     .hero {
@@ -543,6 +577,10 @@ header nav a:hover {
     }
 }
 
+
+/* =========================================
+   16. CELULARES
+========================================= */
 
 @media (max-width: 650px) {
 
@@ -609,13 +647,17 @@ header nav a:hover {
     }
 
     .grafico-card {
-        padding: 15px;
+        padding: 17px;
+    }
+
+    .grafico-card video {
+        max-height: 350px;
     }
 }
 
 
 /* =========================================
-   13. ACESSIBILIDADE
+   17. ACESSIBILIDADE
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
