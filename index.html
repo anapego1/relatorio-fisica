@@ -1,120 +1,62 @@
 
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!-- G. RESULTADOS EXPERIMENTAIS -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<section id="resultados" class="secao">
 
-    <title>PHYSICS LAB | Sistema Massa-Mola</title>
+    <div class="secao-conteudo">
 
-    <link rel="stylesheet" href="style.css">
+        <span class="etiqueta">G — RESULTADOS EXPERIMENTAIS</span>
 
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-</head>
+        <h2>Resultados e Análise Gráfica</h2>
 
-<body>
+        <p>
+            Os dados obtidos durante a prática experimental foram
+            organizados em gráficos e tabelas para analisar o
+            comportamento do período de oscilação diante das
+            alterações nas condições do sistema massa-mola.
+        </p>
 
-    <!-- CABEÇALHO -->
+        <!-- ANÁLISE DA CONSTANTE ELÁSTICA -->
 
-    <header>
+        <div class="grupo-graficos">
 
-        <div class="logo">
-            PHYSICS <span>LAB</span>
-        </div>
+            <span class="etiqueta">ANÁLISE DA CONSTANTE ELÁSTICA</span>
 
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#introducao">Introdução</a>
-            <a href="#mhs">MHS</a>
-            <a href="#arranjo">Arranjo</a>
-            <a href="#materiais">Materiais</a>
-            <a href="#variaveis">Variáveis</a>
-            <a href="#procedimento">Procedimento</a>
-            <a href="#resultados">Resultados</a>
-        </nav>
-
-    </header>
-
-
-    <!-- INÍCIO -->
-
-    <section id="inicio" class="hero">
-
-        <div class="hero-texto">
-
-            <span class="etiqueta">EXPERIMENTO DE FÍSICA</span>
-
-            <h1>
-                Sistema <span>Massa-Mola</span>
-            </h1>
+            <h3>Influência da constante elástica</h3>
 
             <p>
-                Estudo do movimento oscilatório em um sistema massa-mola.
-                Uma investigação experimental sobre os fatores que
-                influenciam o período de oscilação.
+                Nesta análise, são apresentadas as relações entre
+                o período médio, o período quadrático e a constante
+                elástica das molas utilizadas.
             </p>
 
-        </div>
+            <div class="graficos-grid">
 
+                <div class="grafico-card">
 
-        <div class="hero-visual">
+                    <h3>Período médio (T) × Constante elástica (k)</h3>
 
-            <div class="suporte">
+                    <img src="imagens/WhatsApp Image 2026-12-06 at 14.59.05.jpeg"
+                         alt="Gráfico do período médio pela constante elástica">
 
-                <div class="conjunto-mola">
+                    <p class="grafico-legenda">
+                        Relação entre o período médio de oscilação
+                        e a constante elástica da mola.
+                    </p>
 
-                    <!-- MOLA HELICOIDAL -->
+                </div>
 
-                    <svg class="mola"
-                         viewBox="0 0 100 190"
-                         xmlns="http://www.w3.org/2000/svg">
+                <div class="grafico-card">
 
-                        <defs>
+                    <h3>Período quadrático (T²) × Razão inversa (1/k)</h3>
 
-                            <linearGradient id="metal"
-                                x1="0" y1="0" x2="1" y2="0">
+                    <img src="imagens/WhatsApp Image 2026-12-06 at 14.59.15.jpeg"
+                         alt="Gráfico do período quadrático pela razão inversa">
 
-                                <stop offset="0%" stop-color="#455D57"/>
-                                <stop offset="25%" stop-color="#B8C8C0"/>
-                                <stop offset="50%" stop-color="#F0F3EF"/>
-                                <stop offset="75%" stop-color="#829B91"/>
-                                <stop offset="100%" stop-color="#455D57"/>
-
-                            </linearGradient>
-
-                        </defs>
-
-                        <path
-                            d="
-                            M50 0
-                            C15 5, 15 10, 50 15
-                            C85 20, 85 25, 50 30
-                            C15 35, 15 40, 50 45
-                            C85 50, 85 55, 50 60
-                            C15 65, 15 70, 50 75
-                            C85 80, 85 85, 50 90
-                            C15 95, 15 100, 50 105
-                            C85 110, 85 115, 50 120
-                            C15 125, 15 130, 50 135
-                            C85 140, 85 145, 50 150
-                            C15 155, 15 160, 50 165
-                            C85 170, 85 175, 50 180
-                            C15 185, 15 188, 50 190
-                            "
-                            fill="none"
-                            stroke="url(#metal)"
-                            stroke-width="6"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                        />
-
-                    </svg>
-
-
-                    <!-- MASSA -->
-
-                    <div class="peso"></div>
+                    <p class="grafico-legenda">
+                        Relação entre o quadrado do período e o
+                        inverso da constante elástica.
+                    </p>
 
                 </div>
 
@@ -122,334 +64,48 @@
 
         </div>
 
-    </section>
 
+        <!-- ANÁLISE DA MASSA -->
 
-    <!-- A. INTRODUÇÃO -->
+        <div class="grupo-graficos">
 
-    <section id="introducao" class="secao">
+            <span class="etiqueta">ANÁLISE DA MASSA</span>
 
-        <div class="secao-conteudo">
-
-            <span class="etiqueta">A — INTRODUÇÃO</span>
-
-            <h2>Introdução</h2>
+            <h3>Influência da massa suspensa</h3>
 
             <p>
-                O movimento oscilatório está presente em diversos fenômenos
-                físicos e pode ser observado em sistemas que realizam
-                movimentos repetitivos em torno de uma posição de equilíbrio.
-                Um exemplo desse comportamento é o sistema massa-mola,
-                constituído por um corpo suspenso em uma mola que, quando
-                deslocado de sua posição de equilíbrio e liberado,
-                passa a oscilar.
+                Os gráficos seguintes apresentam o comportamento
+                do período de oscilação em função da massa suspensa,
+                permitindo observar a relação entre essas grandezas.
             </p>
 
-            <p>
-                Esse sistema permite estudar o Movimento Harmônico Simples
-                (MHS), modelo utilizado para descrever oscilações periódicas.
-                Por meio dessa prática experimental, busca-se compreender
-                como diferentes fatores influenciam o período de oscilação,
-                relacionando os resultados obtidos com os modelos teóricos
-                da Física.
-            </p>
+            <div class="graficos-grid">
 
-            <div class="pergunta-investigativa">
+                <div class="grafico-card">
 
-                <span>Pergunta investigativa</span>
+                    <h3>Período quadrático (T²) × Massa (m)</h3>
 
-                <h3>
-                    Como a massa suspensa, a constante elástica da mola
-                    e a amplitude inicial de soltura influenciam o período
-                    de oscilação de um sistema massa-mola?
-                </h3>
+                    <img src="imagens/WhatsApp Image 2026-12-06 at 15.35.18 (1).jpeg"
+                         alt="Gráfico do período quadrático pela massa">
 
-            </div>
-
-            <p>
-                Este projeto investiga essa relação por meio de medições
-                sistemáticas do tempo de oscilação de um sistema massa-mola,
-                utilizando diferentes valores de massa. A partir dos dados
-                obtidos, serão construídos gráficos T x m e T² x m, com base
-                na equação do período de oscilação, permitindo analisar a
-                relação entre a massa e o período de oscilação e determinar
-                experimentalmente a constante elástica da mola.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- B. FUNDAMENTAÇÃO TEÓRICA -->
-
-    <section id="mhs" class="secao">
-
-        <div class="secao-conteudo">
-
-            <span class="etiqueta">B — FUNDAMENTAÇÃO TEÓRICA</span>
-
-            <h2>Movimento Harmônico Simples (MHS) e sistema massa-mola</h2>
-
-            <p>
-                O Movimento Harmônico Simples (MHS) é um movimento periódico
-                no qual um corpo oscila em torno de uma posição de equilíbrio,
-                sob a ação de uma força restauradora proporcional ao
-                deslocamento e de sentido contrário a ele.
-            </p>
-
-            <p>
-                No sistema massa-mola, esse movimento ocorre quando uma
-                massa é presa a uma mola e deslocada de sua posição de
-                equilíbrio. Ao ser solta, a força elástica faz com que
-                o corpo realize oscilações.
-            </p>
-
-            <h3>Lei de Hooke</h3>
-
-            <p>
-                O comportamento da força elástica é descrito pela Lei
-                de Hooke:
-            </p>
-
-            <div class="formula">
-                F = -kx
-            </div>
-
-            <p>Em que:</p>
-
-            <ul>
-                <li>F = força elástica (N);</li>
-                <li>k = constante elástica da mola (N/m);</li>
-                <li>x = deslocamento em relação à posição de equilíbrio (m).</li>
-            </ul>
-
-            <h3>Período de Oscilação (T)</h3>
-
-            <p>
-                O período de oscilação corresponde ao tempo necessário
-                para que o sistema complete uma oscilação inteira. Ele
-                depende da massa suspensa e da constante elástica da mola,
-                sendo determinado pela expressão:
-            </p>
-
-            <div class="formula">
-                T = 2π√(m/k)
-            </div>
-
-            <p>Em que:</p>
-
-            <ul>
-                <li>T = período de oscilação (s);</li>
-                <li>m = massa suspensa (kg);</li>
-                <li>k = constante elástica da mola (N/m).</li>
-            </ul>
-
-            <p>
-                A equação demonstra que, mantendo a mesma mola, o período
-                aumenta conforme a massa suspensa aumenta.
-            </p>
-
-            <h3>Linearização da Equação para Análise Gráfica</h3>
-
-            <p>
-                Para facilitar a análise da relação entre a massa e o
-                período, a equação pode ser elevada ao quadrado, resultando
-                em uma relação entre o quadrado do período e a massa.
-            </p>
-
-            <div class="formula">
-                T² = (4π²/k) · m
-            </div>
-
-            <p>
-                Essa expressão apresenta uma relação linear entre o
-                quadrado do período (T²) e a massa (m). Assim, é possível
-                construir um gráfico T² x m, no qual a inclinação da
-                reta corresponde a:
-            </p>
-
-            <div class="formula">
-                a = 4π²/k
-            </div>
-
-            <p>
-                A partir do gradiente da reta, pode-se determinar
-                experimentalmente a constante elástica da mola.
-            </p>
-
-            <div class="formula">
-                k = 4π²/a
-            </div>
-
-            <h3>Determinação experimental da constante elástica</h3>
-
-            <p>
-                A constante elástica representa a resistência da mola
-                à deformação. Seu valor pode ser determinado
-                experimentalmente por meio da análise do gráfico T² x m,
-                utilizando os dados de massa e período obtidos durante
-                o experimento.
-            </p>
-
-            <p>
-                Dessa forma, a investigação permite verificar a relação
-                entre a massa suspensa e o período de oscilação,
-                comparando os resultados experimentais com o modelo
-                teórico do Movimento Harmônico Simples.
-            </p>
-
-            <h3>Limitações do experimento</h3>
-
-            <p>
-                O experimento apresenta algumas limitações relacionadas
-                às condições reais dos materiais e à execução das
-                medições. A mola utilizada pode não apresentar
-                comportamento perfeitamente elástico, podendo ocorrer
-                pequenas variações em sua deformação e oscilação.
-                Além disso, fatores como a resistência do ar, o atrito
-                interno da mola e possíveis imprecisões na medição do
-                tempo podem influenciar os resultados obtidos.
-            </p>
-
-            <p>
-                Também é importante considerar que o modelo teórico
-                do Movimento Harmônico Simples pressupõe condições
-                ideais, como oscilações de pequena amplitude e ausência
-                de forças dissipativas. Dessa forma, diferenças entre
-                os valores teóricos e experimentais podem ocorrer
-                devido às limitações dos materiais e dos instrumentos
-                utilizados.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- C. ARRANJO EXPERIMENTAL -->
-
-    <section id="arranjo" class="secao">
-
-        <div class="secao-conteudo">
-
-            <span class="etiqueta">C — ARRANJO EXPERIMENTAL</span>
-
-            <h2>Arranjo Experimental</h2>
-
-            <p>
-                O arranjo experimental consiste em um sistema massa-mola
-                vertical, composto por uma mola helicoidal fixada em um
-                suporte rígido e estável, com uma massa suspensa em sua
-                extremidade inferior. A montagem permite que a massa
-                realize oscilações verticais após ser deslocada de sua
-                posição de equilíbrio e liberada.
-            </p>
-
-            <p>
-                Uma régua milimetrada deve ser posicionada paralelamente
-                à mola, permitindo identificar a posição de equilíbrio
-                e controlar a amplitude inicial de soltura. Um cronômetro
-                digital é utilizado para medir o tempo necessário para
-                a realização das oscilações.
-            </p>
-
-            <p>
-                Durante o experimento, são utilizadas diferentes massas
-                suspensas, variando as molas e uma amplitude inicial
-                controlada, para investigar a influência da massa sobre
-                o período de oscilação. A montagem também deve garantir
-                que o movimento ocorra predominantemente na direção
-                vertical, evitando oscilações laterais.
-            </p>
-
-            <h3>Diagrama do aparato experimental</h3>
-
-            <div class="diagrama">
-                <p>Diagrama do aparato experimental</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- D. MATERIAIS -->
-
-    <section id="materiais" class="secao">
-
-        <div class="secao-conteudo">
-
-            <span class="etiqueta">D — MATERIAIS</span>
-
-            <h2>Materiais</h2>
-
-            <p>Para a realização do experimento, foram utilizados:</p>
-
-            <ul>
-                <li>Suporte rígido com haste vertical;</li>
-                <li>Molas;</li>
-                <li>Massas aferidas;</li>
-                <li>Suporte para as massas;</li>
-                <li>Régua de 50 cm;</li>
-                <li>Cronômetro digital.</li>
-            </ul>
-
-            <h3>D.1 — Descrição da montagem experimental</h3>
-
-            <p>
-                Podemos explicar teoricamente como funciona a montagem:
-                a mola é presa ao suporte vertical, enquanto a massa é
-                suspensa em sua extremidade inferior, permitindo o
-                movimento de oscilação vertical.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- E. VARIÁVEIS DO EXPERIMENTO -->
-
-    <section id="variaveis" class="secao">
-
-        <div class="secao-conteudo">
-
-            <span class="etiqueta">E — VARIÁVEIS DO EXPERIMENTO</span>
-
-            <h2>Variáveis do Experimento</h2>
-
-            <div class="tabela-variaveis">
-
-                <div class="variavel-coluna">
-
-                    <h3>Variável independente</h3>
-
-                    <ul>
-                        <li>Etapa 1: massa suspensa (m);</li>
-                        <li>Etapa 2: constante elástica da mola (k);</li>
-                        <li>Etapa 3: amplitude inicial de soltura.</li>
-                    </ul>
+                    <p class="grafico-legenda">
+                        Relação entre o quadrado do período
+                        e a massa suspensa.
+                    </p>
 
                 </div>
 
-                <div class="variavel-coluna">
+                <div class="grafico-card">
 
-                    <h3>Variável dependente</h3>
+                    <h3>Período médio (T) × Massa (m)</h3>
 
-                    <p>Período de oscilação (T).</p>
+                    <img src="imagens/WhatsApp Image 2026-12-06 at 15.35.18.jpeg"
+                         alt="Gráfico do período médio pela massa">
 
-                </div>
-
-                <div class="variavel-coluna">
-
-                    <h3>Variáveis controladas</h3>
-
-                    <ul>
-                        <li>Etapa 1: constante elástica da mola (k) e amplitude inicial;</li>
-                        <li>Etapa 2: massa suspensa (m) e amplitude inicial;</li>
-                        <li>Etapa 3: massa suspensa (m) e constante elástica da mola (k).</li>
-                    </ul>
+                    <p class="grafico-legenda">
+                        Comportamento do período médio conforme
+                        a massa suspensa é alterada.
+                    </p>
 
                 </div>
 
@@ -457,184 +113,174 @@
 
         </div>
 
-    </section>
 
+        <!-- ÚLTIMO GRÁFICO -->
 
-    <!-- F. PROCEDIMENTO EXPERIMENTAL -->
+        <div class="grupo-graficos">
 
-    <section id="procedimento" class="secao">
+            <span class="etiqueta">ANÁLISE COMPLEMENTAR</span>
 
-        <div class="secao-conteudo">
-
-            <span class="etiqueta">F — PROCEDIMENTO EXPERIMENTAL</span>
-
-            <h2>Procedimento Experimental</h2>
-
-            <h3>F.1 — Preparação</h3>
+            <h3>Último gráfico experimental</h3>
 
             <p>
-                Inicialmente, montou-se o sistema massa-mola, fixando
-                a mola ao suporte rígido e estável. Em seguida,
-                verificou-se se a mola estava devidamente posicionada
-                e livre para oscilar verticalmente. As massas foram
-                organizadas para serem acopladas à extremidade inferior
-                da mola durante a realização das medições.
+                Neste gráfico, são apresentados os resultados da
+                última análise realizada durante o experimento,
+                complementando a investigação do comportamento
+                do sistema massa-mola.
             </p>
 
-            <h3>F.2 — Coleta de dados</h3>
+            <div class="grafico-card">
 
-            <p>
-                Após a preparação do sistema, foram adicionadas
-                diferentes massas à extremidade inferior da mola.
-                Para cada massa utilizada, o sistema foi colocado
-                em oscilação vertical, e o tempo necessário para
-                completar um determinado número de oscilações foi
-                registrado com o auxílio de um cronômetro. As medições
-                foram realizadas para cada configuração, permitindo
-                comparar os períodos de oscilação em função da
-                massa adicionada.
-            </p>
+                <img src="COLE_AQUI_O_LINK_DO_ULTIMO_GRAFICO"
+                     alt="Último gráfico experimental">
 
-            <h3>F.3 — Precauções e segurança</h3>
-
-            <p>
-                Durante a realização do experimento, foram adotados
-                cuidados para garantir a segurança dos participantes
-                e a precisão das medições. O suporte foi mantido em
-                uma superfície firme e estável, verificando-se a
-                fixação adequada da mola e das massas utilizadas.
-                Também foi necessário evitar que as massas
-                ultrapassassem o limite de elasticidade da mola,
-                prevenindo deformações permanentes.
-            </p>
-
-            <p>
-                Além disso, os participantes mantiveram distância
-                adequada do sistema durante as oscilações, evitando
-                acidentes e interferências no movimento.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- G. RESULTADOS EXPERIMENTAIS -->
-
-    <section id="resultados" class="secao">
-
-        <div class="secao-conteudo">
-
-            <span class="etiqueta">G — RESULTADOS EXPERIMENTAIS</span>
-
-            <h2>Resultados e Análise Gráfica</h2>
-
-            <p>
-                Os dados obtidos durante a prática experimental foram
-                organizados em gráficos para analisar o comportamento
-                do período de oscilação diante das alterações nas
-                condições do sistema massa-mola.
-            </p>
-
-
-            <!-- ANÁLISE DA CONSTANTE ELÁSTICA -->
-
-            <div class="grupo-graficos">
-
-                <span class="etiqueta">ANÁLISE DA CONSTANTE ELÁSTICA</span>
-
-                <h3>Influência da constante elástica</h3>
-
-                <p>
-                    Nesta análise, são apresentadas as relações entre
-                    o período médio, o período quadrático e a constante
-                    elástica das molas utilizadas.
+                <p class="grafico-legenda">
+                    Representação gráfica dos dados obtidos
+                    na última etapa da análise experimental.
                 </p>
 
-                <div class="graficos-grid">
+            </div>
 
-                    <div class="grafico-card">
-
-                        <h3>Período médio (T) × Constante elástica (k)</h3>
-
-                        <img
-                            <img src="imagens/WhatsApp Image 2026-12-06 at 14.59.05.jpeg" alt="Gráfico 1">
-                        >
-
-                        <p class="grafico-legenda">
-                            Relação entre o período médio de oscilação
-                            e a constante elástica da mola.
-                        </p>
-
-                    </div>
+        </div>
 
 
-                    <div class="grafico-card">
+        <!-- TABELAS EXPERIMENTAIS -->
 
-                        <h3>Período quadrático (T²) × Razão inversa (1/k)</h3>
+        <div class="grupo-graficos">
 
-                        <img
-                            <img src="imagens/WhatsApp Image 2026-12-06 at 14.59.15.jpeg" alt="Gráfico 2">
-                        >
+            <span class="etiqueta">ORGANIZAÇÃO DOS DADOS</span>
 
-                        <p class="grafico-legenda">
-                            Relação entre o quadrado do período e o
-                            inverso da constante elástica.
-                        </p>
+            <h3>Tabelas de resultados</h3>
 
-                    </div>
+            <p>
+                Os valores registrados durante as medições foram
+                organizados em tabelas, facilitando a comparação
+                entre as diferentes condições utilizadas no
+                experimento e a interpretação dos resultados.
+            </p>
+
+            <div class="graficos-grid">
+
+                <div class="grafico-card">
+
+                    <h3>Tabela 1 — Dados experimentais</h3>
+
+                    <img src="COLE_AQUI_O_LINK_DA_TABELA_1"
+                         alt="Primeira tabela de dados experimentais">
+
+                    <p class="grafico-legenda">
+                        Primeira organização dos dados coletados
+                        durante a realização do experimento.
+                    </p>
+
+                </div>
+
+                <div class="grafico-card">
+
+                    <h3>Tabela 2 — Dados experimentais</h3>
+
+                    <img src="COLE_AQUI_O_LINK_DA_TABELA_2"
+                         alt="Segunda tabela de dados experimentais">
+
+                    <p class="grafico-legenda">
+                        Continuação dos registros utilizados
+                        para a análise das grandezas físicas.
+                    </p>
 
                 </div>
 
             </div>
 
+            <div class="grafico-card">
 
-            <!-- ANÁLISE DA MASSA -->
+                <h3>Tabela 3 — Dados experimentais</h3>
 
-            <div class="grupo-graficos">
+                <img src="COLE_AQUI_O_LINK_DA_TABELA_3"
+                     alt="Terceira tabela de dados experimentais">
 
-                <span class="etiqueta">ANÁLISE DA MASSA</span>
-
-                <h3>Influência da massa suspensa</h3>
-
-                <p>
-                    Os gráficos seguintes apresentam o comportamento
-                    do período de oscilação em função da massa suspensa,
-                    permitindo observar a relação entre essas grandezas.
+                <p class="grafico-legenda">
+                    Últimos registros da coleta de dados,
+                    utilizados para complementar a análise.
                 </p>
 
-                <div class="graficos-grid">
+            </div>
 
-                    <div class="grafico-card">
-
-                        <h3>Período quadrático (T²) × Massa (m)</h3>
-
-                        <img
-                           <img src="imagens/WhatsApp Image 2026-12-06 at 15.35.18 (1).jpeg" alt="Gráfico 3">
-                        >
-
-                        <p class="grafico-legenda">
-                            Relação linear entre o quadrado do período
-                            e a massa suspensa.
-                        </p>
-
-                    </div>
+        </div>
 
 
-                    <div class="grafico-card">
+        <!-- REGISTRO EM VÍDEO -->
 
-                        <h3>Período médio (T) × Massa (m)</h3>
+        <div class="grupo-graficos">
 
-                        <img
-                            <img src="imagens/WhatsApp Image 2026-12-06 at 15.35.18.jpeg" alt="Gráfico 4">
-                        >
+            <span class="etiqueta">REGISTRO EXPERIMENTAL</span>
 
-                        <p class="grafico-legenda">
-                            Comportamento do período médio conforme
-                            a massa suspensa é alterada.
-                        </p>
+            <h3>Realização do experimento</h3>
 
-                    </div>
+            <p>
+                Para complementar os resultados apresentados,
+                foi registrado em vídeo o desenvolvimento da
+                atividade prática. O registro mostra a realização
+                do experimento e permite visualizar como ocorreu
+                a montagem e a coleta dos dados do sistema
+                massa-mola.
+            </p>
+
+            <div class="grafico-card">
+
+                <video controls style="width: 100%; border-radius: 12px;">
+                    <source src="COLE_AQUI_O_LINK_DO_VIDEO.mp4"
+                            type="video/mp4">
+                    Seu navegador não conseguiu reproduzir o vídeo.
+                </video>
+
+                <p class="grafico-legenda">
+                    Registro em vídeo da realização da atividade experimental.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- REGISTROS FOTOGRÁFICOS -->
+
+        <div class="grupo-graficos">
+
+            <span class="etiqueta">REGISTROS FOTOGRÁFICOS</span>
+
+            <h3>Registros da atividade prática</h3>
+
+            <p>
+                Além dos dados e resultados obtidos, foram realizadas
+                fotografias para documentar diferentes momentos da
+                atividade experimental. Esses registros complementam
+                a apresentação e permitem visualizar aspectos da
+                execução prática do projeto.
+            </p>
+
+            <div class="graficos-grid">
+
+                <div class="grafico-card">
+
+                    <img src="COLE_AQUI_O_LINK_DA_IMAGEM_1"
+                         alt="Primeiro registro fotográfico do experimento">
+
+                    <p class="grafico-legenda">
+                        Registro fotográfico de uma etapa da atividade
+                        prática realizada pelo grupo.
+                    </p>
+
+                </div>
+
+                <div class="grafico-card">
+
+                    <img src="COLE_AQUI_O_LINK_DA_IMAGEM_2"
+                         alt="Segundo registro fotográfico do experimento">
+
+                    <p class="grafico-legenda">
+                        Registro complementar da realização do
+                        experimento massa-mola.
+                    </p>
 
                 </div>
 
@@ -642,11 +288,6 @@
 
         </div>
 
-    </section>
+    </div>
 
-
-    <script src="script.js"></script>
-
-</body>
-
-</html>
+</section>
