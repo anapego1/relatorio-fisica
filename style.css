@@ -31,13 +31,12 @@ body {
     line-height: 1.8;
 }
 
-
 /* CABEÇALHO */
 
 header {
     width: 100%;
     min-height: 85px;
-    padding: 15px 5%;
+    padding: 15px 7%;
     background-color: var(--fundo);
     display: flex;
     align-items: center;
@@ -67,7 +66,7 @@ header nav {
     align-items: center;
     justify-content: flex-end;
     flex-wrap: wrap;
-    gap: 10px 16px;
+    gap: 10px 18px;
 }
 
 header nav a {
@@ -81,7 +80,6 @@ header nav a {
 header nav a:hover {
     color: var(--verde-escuro);
 }
-
 
 /* INÍCIO */
 
@@ -156,7 +154,6 @@ header nav a:hover {
     background-color: var(--verde-escuro);
     transform: translateY(-3px);
 }
-
 
 /* ILUSTRAÇÃO MASSA-MOLA */
 
@@ -261,7 +258,6 @@ header nav a:hover {
     }
 }
 
-
 /* SEÇÕES */
 
 .secao {
@@ -329,7 +325,6 @@ header nav a:hover {
     color: var(--verde-escuro);
 }
 
-
 /* PERGUNTA INVESTIGATIVA */
 
 .pergunta-investigativa {
@@ -356,7 +351,6 @@ header nav a:hover {
     margin: 12px 0 0;
 }
 
-
 /* FÓRMULAS */
 
 .formula {
@@ -373,8 +367,7 @@ header nav a:hover {
     overflow-x: auto;
 }
 
-
-/* IMAGENS E DIAGRAMAS */
+/* DIAGRAMAS E IMAGENS */
 
 .diagrama,
 .imagem-figura {
@@ -405,7 +398,6 @@ figcaption {
     margin-top: 15px;
     text-align: center;
 }
-
 
 /* VARIÁVEIS */
 
@@ -439,8 +431,7 @@ figcaption {
     font-size: 15px;
 }
 
-
-/* RESULTADOS */
+/* RESULTADOS E GRÁFICOS */
 
 .grupo-graficos {
     margin-top: 65px;
@@ -458,63 +449,6 @@ figcaption {
 .grupo-graficos > p {
     max-width: 850px;
 }
-
-
-/* TABELAS */
-
-.tabela-scroll {
-    width: 100%;
-    overflow-x: auto;
-    margin: 25px 0 45px;
-    background-color: var(--cartao);
-    border: 1px solid var(--linha);
-    border-radius: 8px;
-    box-shadow: 0 5px 20px #263A4A08;
-}
-
-.tabela-dados {
-    width: 100%;
-    min-width: 1000px;
-    border-collapse: collapse;
-    background-color: var(--cartao);
-    font-size: 13px;
-    text-align: center;
-}
-
-.tabela-dados thead {
-    background-color: var(--azul);
-    color: white;
-}
-
-.tabela-dados th {
-    padding: 16px 12px;
-    font-weight: 700;
-    line-height: 1.5;
-    border: 1px solid #526575;
-}
-
-.tabela-dados td {
-    padding: 13px 12px;
-    border: 1px solid var(--linha);
-    color: var(--grafite);
-    white-space: nowrap;
-}
-
-.tabela-dados tbody tr:nth-child(even) {
-    background-color: #F4F6F3;
-}
-
-.tabela-dados tbody tr:hover {
-    background-color: #EAEFEA;
-}
-
-.tabela-dados th:first-child,
-.tabela-dados td:first-child {
-    font-weight: 700;
-}
-
-
-/* GRÁFICOS */
 
 .graficos-grid {
     display: grid;
@@ -545,13 +479,6 @@ figcaption {
     line-height: 1.5;
 }
 
-.grafico-card canvas {
-    width: 100% !important;
-    max-width: 100%;
-    height: auto !important;
-    min-height: 220px;
-}
-
 .grafico-card img,
 .grafico-imagem {
     width: 100%;
@@ -572,6 +499,117 @@ figcaption {
     text-align: left !important;
 }
 
+/* TABELAS */
+
+.tabela-scroll {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0 12px;
+    background: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 9px;
+    box-shadow: 0 5px 20px #263A4A08;
+}
+
+.tabela-dados {
+    width: 100%;
+    min-width: 980px;
+    border-collapse: collapse;
+    color: var(--grafite);
+    font-size: 13px;
+    line-height: 1.45;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.tabela-dados caption {
+    padding: 18px 15px;
+    color: var(--azul);
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    text-align: left;
+}
+
+.tabela-dados th,
+.tabela-dados td {
+    padding: 11px 9px;
+    border: 1px solid var(--linha);
+    white-space: nowrap;
+}
+
+.tabela-dados thead th {
+    background: var(--azul);
+    color: #FFFFFF;
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.tabela-dados tbody th {
+    background: var(--fundo-secundario);
+    color: var(--azul);
+    font-weight: 800;
+}
+
+.tabela-dados tbody tr:nth-child(even) td {
+    background: #F8F7F3;
+}
+
+.tabela-dados tbody tr:hover td,
+.tabela-dados tbody tr:hover th {
+    background: #EAF0EC;
+}
+
+.nota-tabela,
+.nota-calculo {
+    margin: 12px 0 0 !important;
+    color: var(--texto-secundario) !important;
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+    text-align: left !important;
+}
+
+/* CÁLCULOS EXPERIMENTAIS */
+
+.calculos-experimentais {
+    margin: 45px 0;
+    padding: 30px;
+    background: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #263A4A08;
+}
+
+.calculos-experimentais > .etiqueta {
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.calculos-experimentais > h3 {
+    margin: 8px 0 25px;
+}
+
+.calculo-bloco {
+    padding: 22px 0;
+    border-top: 1px solid var(--linha);
+}
+
+.calculo-bloco h4 {
+    margin: 0 0 12px;
+    color: var(--verde-escuro);
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+}
+
+.calculo-bloco p {
+    margin-bottom: 12px;
+}
+
+.calculo-bloco .formula {
+    margin: 15px 0;
+    font-size: 17px;
+}
 
 /* VÍDEOS */
 
@@ -599,21 +637,15 @@ figcaption {
     outline-offset: 3px;
 }
 
-
 /* FOTOGRAFIAS */
 
-figure.grafico-card {
-    margin: 0;
-}
-
-.grafico-card img {
+.grupo-graficos .grafico-card img {
     transition: 0.3s;
 }
 
-.grafico-card img:hover {
+.grupo-graficos .grafico-card img:hover {
     opacity: 0.96;
 }
-
 
 /* RODAPÉ */
 
@@ -630,11 +662,9 @@ footer p {
     margin: 5px 0;
 }
 
-
 /* TABLETS */
 
 @media (max-width: 1000px) {
-
     header {
         padding: 20px 5%;
         flex-wrap: wrap;
@@ -662,17 +692,11 @@ footer p {
     .tabela-variaveis {
         grid-template-columns: 1fr;
     }
-
-    .tabela-dados {
-        font-size: 12px;
-    }
 }
-
 
 /* CELULARES */
 
 @media (max-width: 650px) {
-
     html {
         scroll-padding-top: 180px;
     }
@@ -753,27 +777,21 @@ footer p {
         grid-template-columns: 1fr;
     }
 
-    .grafico-card canvas {
-        min-height: 200px;
-    }
-
     .grafico-card video,
     .video-card video {
         max-height: 350px;
     }
 
-    .tabela-scroll {
-        margin: 20px 0 35px;
+    .calculos-experimentais {
+        padding: 20px;
+    }
+
+    .calculo-bloco .formula {
+        font-size: 14px;
     }
 
     .tabela-dados {
-        min-width: 1000px;
-        font-size: 11px;
-    }
-
-    .tabela-dados th,
-    .tabela-dados td {
-        padding: 10px 8px;
+        font-size: 12px;
     }
 
     footer {
@@ -781,11 +799,9 @@ footer p {
     }
 }
 
-
 /* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
-
     *,
     *::before,
     *::after {
