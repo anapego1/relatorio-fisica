@@ -31,12 +31,13 @@ body {
     line-height: 1.8;
 }
 
+
 /* CABEÇALHO */
 
 header {
     width: 100%;
     min-height: 85px;
-    padding: 15px 7%;
+    padding: 15px 5%;
     background-color: var(--fundo);
     display: flex;
     align-items: center;
@@ -66,7 +67,7 @@ header nav {
     align-items: center;
     justify-content: flex-end;
     flex-wrap: wrap;
-    gap: 10px 18px;
+    gap: 10px 16px;
 }
 
 header nav a {
@@ -80,6 +81,7 @@ header nav a {
 header nav a:hover {
     color: var(--verde-escuro);
 }
+
 
 /* INÍCIO */
 
@@ -154,6 +156,7 @@ header nav a:hover {
     background-color: var(--verde-escuro);
     transform: translateY(-3px);
 }
+
 
 /* ILUSTRAÇÃO MASSA-MOLA */
 
@@ -258,6 +261,7 @@ header nav a:hover {
     }
 }
 
+
 /* SEÇÕES */
 
 .secao {
@@ -266,8 +270,6 @@ header nav a:hover {
     background-color: var(--fundo);
     border-top: 1px solid var(--linha);
 }
-
-/* ALTERNÂNCIA DE FUNDOS */
 
 .secao:nth-of-type(even) {
     background-color: var(--fundo-secundario);
@@ -327,6 +329,7 @@ header nav a:hover {
     color: var(--verde-escuro);
 }
 
+
 /* PERGUNTA INVESTIGATIVA */
 
 .pergunta-investigativa {
@@ -353,6 +356,7 @@ header nav a:hover {
     margin: 12px 0 0;
 }
 
+
 /* FÓRMULAS */
 
 .formula {
@@ -369,7 +373,8 @@ header nav a:hover {
     overflow-x: auto;
 }
 
-/* DIAGRAMAS E IMAGENS */
+
+/* IMAGENS E DIAGRAMAS */
 
 .diagrama,
 .imagem-figura {
@@ -400,6 +405,7 @@ figcaption {
     margin-top: 15px;
     text-align: center;
 }
+
 
 /* VARIÁVEIS */
 
@@ -433,7 +439,8 @@ figcaption {
     font-size: 15px;
 }
 
-/* RESULTADOS E GRÁFICOS */
+
+/* RESULTADOS */
 
 .grupo-graficos {
     margin-top: 65px;
@@ -451,6 +458,63 @@ figcaption {
 .grupo-graficos > p {
     max-width: 850px;
 }
+
+
+/* TABELAS */
+
+.tabela-scroll {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0 45px;
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px #263A4A08;
+}
+
+.tabela-dados {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    background-color: var(--cartao);
+    font-size: 13px;
+    text-align: center;
+}
+
+.tabela-dados thead {
+    background-color: var(--azul);
+    color: white;
+}
+
+.tabela-dados th {
+    padding: 16px 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    border: 1px solid #526575;
+}
+
+.tabela-dados td {
+    padding: 13px 12px;
+    border: 1px solid var(--linha);
+    color: var(--grafite);
+    white-space: nowrap;
+}
+
+.tabela-dados tbody tr:nth-child(even) {
+    background-color: #F4F6F3;
+}
+
+.tabela-dados tbody tr:hover {
+    background-color: #EAEFEA;
+}
+
+.tabela-dados th:first-child,
+.tabela-dados td:first-child {
+    font-weight: 700;
+}
+
+
+/* GRÁFICOS */
 
 .graficos-grid {
     display: grid;
@@ -481,6 +545,13 @@ figcaption {
     line-height: 1.5;
 }
 
+.grafico-card canvas {
+    width: 100% !important;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 220px;
+}
+
 .grafico-card img,
 .grafico-imagem {
     width: 100%;
@@ -501,14 +572,6 @@ figcaption {
     text-align: left !important;
 }
 
-/* TABELAS */
-
-.grafico-card img[alt*="tabela"],
-.grafico-card img[alt*="Tabela"] {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-}
 
 /* VÍDEOS */
 
@@ -536,15 +599,21 @@ figcaption {
     outline-offset: 3px;
 }
 
+
 /* FOTOGRAFIAS */
 
-.grupo-graficos .grafico-card img {
+figure.grafico-card {
+    margin: 0;
+}
+
+.grafico-card img {
     transition: 0.3s;
 }
 
-.grupo-graficos .grafico-card img:hover {
+.grafico-card img:hover {
     opacity: 0.96;
 }
+
 
 /* RODAPÉ */
 
@@ -560,6 +629,7 @@ footer p {
     font-size: 13px;
     margin: 5px 0;
 }
+
 
 /* TABLETS */
 
@@ -592,7 +662,12 @@ footer p {
     .tabela-variaveis {
         grid-template-columns: 1fr;
     }
+
+    .tabela-dados {
+        font-size: 12px;
+    }
 }
+
 
 /* CELULARES */
 
@@ -678,15 +753,34 @@ footer p {
         grid-template-columns: 1fr;
     }
 
+    .grafico-card canvas {
+        min-height: 200px;
+    }
+
     .grafico-card video,
     .video-card video {
         max-height: 350px;
+    }
+
+    .tabela-scroll {
+        margin: 20px 0 35px;
+    }
+
+    .tabela-dados {
+        min-width: 1000px;
+        font-size: 11px;
+    }
+
+    .tabela-dados th,
+    .tabela-dados td {
+        padding: 10px 8px;
     }
 
     footer {
         padding: 30px 7%;
     }
 }
+
 
 /* ACESSIBILIDADE */
 
