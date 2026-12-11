@@ -1,1181 +1,819 @@
 
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Relatório experimental de Física sobre o período de oscilação de um sistema massa-mola e o Movimento Harmônico Simples.">
-<title>MASSA-MOLA | Experimento de Física</title>
-
-<link rel="stylesheet" href="style.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-</head>
-
-<body>
-
-<header>
-  <div class="logo">MASSA-MOLA</div>
-
-  <nav aria-label="Navegação principal">
-    <a href="#inicio">Início</a>
-    <a href="#introducao">Introdução</a>
-    <a href="#mhs">MHS</a>
-    <a href="#arranjo">Arranjo</a>
-    <a href="#materiais">Materiais</a>
-    <a href="#variaveis">Variáveis</a>
-    <a href="#procedimento">Procedimento</a>
-    <a href="#resultados">Resultados</a>
-    <a href="#analise-grafica">Gráficos</a>
-    <a href="#discussao">Discussão</a>
-    <a href="#incertezas">Incertezas</a>
-    <a href="#conclusao">Conclusão</a>
-  </nav>
-</header>
-
-<main>
-
-<!-- INÍCIO -->
-<section id="inicio" class="hero">
-  <div class="hero-texto">
-
-    <span class="etiqueta">PROJETO EXPERIMENTAL DE FÍSICA · INFO2A</span>
-
-    <h1>Sistema <span>Massa-Mola</span></h1>
-
-    <p>
-      O período de oscilação de um sistema massa-mola: uma investigação
-      experimental sobre a influência da massa suspensa, da constante
-      elástica e da amplitude inicial.
-    </p>
-
-    <p class="identificacao">
-      Instituto Federal de Mato Grosso do Sul — Campus Três Lagoas<br>
-      1º ano do Ensino Médio · Curso Técnico Integrado em Informática
-    </p>
-
-    <div class="integrantes">
-      <p>
-        <strong>Integrantes:</strong> Júlia Cunha Araujo,
-        Ana Laura Gomes Pego, Ana Roque Amorim e Matheus Almeida Castellani.
-      </p>
-    </div>
-
-    <a class="botao" href="#introducao">Explorar o experimento</a>
-
-  </div>
-
-  <div class="hero-visual" aria-label="Ilustração de um sistema massa-mola">
-
-    <div class="suporte">
-      <div class="conjunto-mola">
-
-        <svg class="mola" viewBox="0 0 100 190"
-          xmlns="http://www.w3.org/2000/svg"
-          role="img" aria-label="Mola helicoidal">
-
-          <defs>
-            <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#455D57"/>
-              <stop offset="25%" stop-color="#B8C8C0"/>
-              <stop offset="50%" stop-color="#F0F3EF"/>
-              <stop offset="75%" stop-color="#829B91"/>
-              <stop offset="100%" stop-color="#455D57"/>
-            </linearGradient>
-          </defs>
-
-          <path d="M50 0 C15 5 15 10 50 15 C85 20 85 25 50 30 C15 35 15 40 50 45 C85 50 85 55 50 60 C15 65 15 70 50 75 C85 80 85 85 50 90 C15 95 15 100 50 105 C85 110 85 115 50 120 C15 125 15 130 50 135 C85 140 85 145 50 150 C15 155 15 160 50 165 C85 170 85 175 50 180 C15 185 15 188 50 190"
-            fill="none"
-            stroke="url(#metal)"
-            stroke-width="6"
-            stroke-linecap="round"
-            stroke-linejoin="round"/>
-        </svg>
-
-        <div class="peso"></div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- A. INTRODUÇÃO -->
-<section id="introducao" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">A — INTRODUÇÃO</span>
-    <h2>Introdução</h2>
-
-    <p>
-      O movimento oscilatório está presente em diversos fenômenos físicos
-      e pode ser observado em sistemas que realizam movimentos repetitivos
-      em torno de uma posição de equilíbrio. Um exemplo desse comportamento
-      é o sistema massa-mola, constituído por um corpo suspenso em uma mola
-      que, quando deslocado de sua posição de equilíbrio e liberado,
-      passa a oscilar.
-    </p>
-
-    <p>
-      Esse sistema permite estudar o Movimento Harmônico Simples (MHS),
-      modelo utilizado para descrever oscilações periódicas. Por meio
-      desta prática experimental, busca-se compreender como diferentes
-      fatores influenciam o período de oscilação, relacionando os
-      resultados obtidos com os modelos teóricos da Física.
-    </p>
-
-    <div class="pergunta-investigativa">
-      <span>Pergunta investigativa</span>
-
-      <h3>
-        Como a massa suspensa, a constante elástica da mola e a amplitude
-        inicial de soltura influenciam o período de oscilação de um
-        sistema massa-mola?
-      </h3>
-    </div>
-
-    <h3>Hipóteses iniciais</h3>
-
-    <p>
-      Antes da realização das medições, foram estabelecidas hipóteses
-      com base no modelo teórico do Movimento Harmônico Simples.
-    </p>
-
-    <ul>
-      <li>
-        <strong>Hipótese 1 — Massa:</strong> mantendo a constante elástica
-        da mola, espera-se que o aumento da massa suspensa provoque
-        o aumento do período de oscilação.
-      </li>
-
-      <li>
-        <strong>Hipótese 2 — Constante elástica:</strong> mantendo
-        a massa suspensa, espera-se que molas mais rígidas apresentem
-        menores períodos de oscilação.
-      </li>
-
-      <li>
-        <strong>Hipótese 3 — Amplitude:</strong> mantendo a massa e
-        a constante elástica, espera-se que o período permaneça
-        aproximadamente constante para diferentes amplitudes iniciais,
-        dentro do limite elástico da mola.
-      </li>
-    </ul>
-
-    <p>
-      Este projeto investiga a influência da massa suspensa, da constante
-      elástica da mola e da amplitude inicial sobre o período de oscilação
-      de um sistema massa-mola. Para isso, são realizadas medições
-      sistemáticas, organizadas em três etapas, permitindo analisar
-      as relações entre essas grandezas por meio de representações gráficas
-      e comparar os resultados experimentais com o modelo teórico do MHS.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- B. FUNDAMENTAÇÃO TEÓRICA -->
-<section id="mhs" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">B — FUNDAMENTAÇÃO TEÓRICA</span>
-    <h2>Movimento Harmônico Simples (MHS) e sistema massa-mola</h2>
-
-    <p>
-      O Movimento Harmônico Simples (MHS) é um movimento periódico no
-      qual um corpo oscila em torno de uma posição de equilíbrio,
-      sob a ação de uma força restauradora proporcional ao deslocamento
-      e de sentido contrário a ele.
-    </p>
-
-    <p>
-      No sistema massa-mola, esse movimento ocorre quando uma massa
-      é presa a uma mola e deslocada de sua posição de equilíbrio.
-      Ao ser solta, a força elástica faz com que o corpo realize
-      oscilações.
-    </p>
-
-    <h3>Lei de Hooke</h3>
-
-    <p>
-      A força elástica é descrita pela Lei de Hooke, que estabelece
-      que a força exercida pela mola é proporcional à deformação
-      e possui sentido contrário ao deslocamento:
-    </p>
-
-    <div class="formula">F = -kx</div>
-
-    <p>Em que:</p>
-
-    <ul>
-      <li><strong>F</strong> = força elástica (N);</li>
-      <li><strong>k</strong> = constante elástica da mola (N/m);</li>
-      <li><strong>x</strong> = deslocamento em relação à posição de equilíbrio (m).</li>
-    </ul>
-
-    <h3>Período de oscilação (T)</h3>
-
-    <p>
-      O período corresponde ao tempo necessário para que o sistema
-      complete uma oscilação inteira. Para um sistema massa-mola ideal,
-      sua expressão matemática é:
-    </p>
-
-    <div class="formula">T = 2π√(m/k)</div>
-
-    <p>Em que:</p>
-
-    <ul>
-      <li><strong>T</strong> = período de oscilação (s);</li>
-      <li><strong>m</strong> = massa suspensa (kg);</li>
-      <li><strong>k</strong> = constante elástica da mola (N/m).</li>
-    </ul>
-
-    <p>
-      A equação demonstra que, mantendo a mesma mola, o período aumenta
-      conforme a massa suspensa aumenta. Da mesma forma, mantendo a
-      massa constante, o aumento da constante elástica provoca a
-      diminuição do período.
-    </p>
-
-    <p>
-      No modelo ideal, o período também independe da amplitude inicial
-      de soltura, propriedade conhecida como isocronismo das oscilações.
-    </p>
-
-    <h3>Frequência angular e aceleração</h3>
-
-    <p>
-      O movimento também pode ser descrito por meio da frequência angular,
-      representada por ω:
-    </p>
-
-    <div class="formula">ω = √(k/m)</div>
-
-    <p>
-      A aceleração no Movimento Harmônico Simples é proporcional
-      ao deslocamento e apresenta sentido contrário:
-    </p>
-
-    <div class="formula">a = -ω²x</div>
-
-    <h3>Linearização da equação para análise gráfica — Etapa 1</h3>
-
-    <p>
-      Para facilitar a análise da relação entre a massa e o período,
-      a equação original pode ser elevada ao quadrado:
-    </p>
-
-    <div class="formula">T² = (4π²/k) · m</div>
-
-    <p>
-      Essa expressão apresenta uma relação linear entre o quadrado
-      do período (T²) e a massa (m). A inclinação da reta corresponde a:
-    </p>
-
-    <div class="formula">a = 4π²/k</div>
-
-    <div class="formula">k = 4π²/a</div>
-
-    <h3>Linearização da equação — Etapa 2</h3>
-
-    <p>
-      Na segunda etapa, a massa permanece constante enquanto são
-      utilizadas molas com diferentes constantes elásticas.
-      A equação pode ser reorganizada:
-    </p>
-
-    <div class="formula">T² = 4π²m · (1/k)</div>
-
-    <p>
-      Nesse caso, o gráfico T² × 1/k apresenta uma relação linear.
-      A inclinação da reta corresponde a:
-    </p>
-
-    <div class="formula">a = 4π²m</div>
-
-    <div class="formula">m = a/(4π²)</div>
-
-    <h3>Energia mecânica no sistema massa-mola</h3>
-
-    <p>
-      Durante a oscilação, ocorre uma transformação contínua entre
-      energia potencial elástica e energia cinética. Nas posições
-      extremas, a velocidade é momentaneamente nula. Na passagem
-      pela posição de equilíbrio, a velocidade é máxima.
-    </p>
-
-    <div class="formula">Ue = ½kx²</div>
-    <div class="formula">Ec = ½mv²</div>
-
-    <p>
-      Em um sistema ideal sem dissipação de energia, a energia mecânica
-      total permanece constante. Entretanto, na prática, a resistência
-      do ar e as características dos materiais podem provocar pequenas
-      perdas de energia.
-    </p>
-
-    <h3>Limitações do modelo teórico</h3>
-
-    <p>
-      O modelo teórico do Movimento Harmônico Simples pressupõe condições
-      ideais, como comportamento elástico linear da mola, pequenas
-      oscilações e ausência de forças dissipativas.
-    </p>
-
-    <p>
-      Em situações reais, fatores como a resistência do ar, o atrito
-      interno da mola, a massa própria da mola e as imprecisões
-      nas medições podem provocar diferenças entre os resultados
-      experimentais e os valores previstos pela teoria.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- C. ARRANJO EXPERIMENTAL -->
-<section id="arranjo" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">C — ARRANJO EXPERIMENTAL</span>
-    <h2>Arranjo experimental</h2>
-
-    <p>
-      O arranjo experimental consistiu em um sistema massa-mola vertical,
-      composto por molas helicoidais fixadas em um suporte rígido e
-      estável, com massas suspensas em suas extremidades inferiores.
-      A montagem permitiu que as massas realizassem oscilações verticais
-      após serem deslocadas de suas posições de equilíbrio e liberadas.
-    </p>
-
-    <p>
-      Uma régua milimetrada foi posicionada paralelamente às molas,
-      permitindo identificar as posições de equilíbrio e controlar
-      as amplitudes iniciais de soltura. Um cronômetro digital foi
-      utilizado para medir o tempo necessário para a realização
-      das oscilações.
-    </p>
-
-    <p>
-      Durante o experimento, foram utilizadas diferentes massas,
-      molas com diferentes constantes elásticas e amplitudes iniciais
-      controladas, de modo a investigar a influência de cada uma
-      dessas grandezas sobre o período de oscilação.
-    </p>
-
-    <p>
-      Buscou-se manter o movimento predominantemente na direção vertical,
-      evitando oscilações laterais que pudessem interferir nas medições.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- D. MATERIAIS -->
-<section id="materiais" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">D — MATERIAIS</span>
-    <h2>Materiais</h2>
-
-    <p>Para a realização do experimento, foram utilizados:</p>
-
-    <ul>
-      <li>Suporte rígido com haste vertical;</li>
-      <li>Molas helicoidais;</li>
-      <li>Massas aferidas;</li>
-      <li>Suporte para as massas;</li>
-      <li>Régua de 50 cm;</li>
-      <li>Cronômetro digital.</li>
-    </ul>
-
-    <h3>D.1 — Descrição da montagem experimental</h3>
-
-    <p>
-      A montagem experimental foi realizada com a fixação das molas
-      ao suporte vertical, mantendo suas extremidades superiores presas
-      e as massas suspensas em suas extremidades inferiores.
-      O conjunto foi organizado de modo a permitir oscilações
-      predominantemente verticais.
-    </p>
-
-    <p>
-      A régua foi utilizada como referência para acompanhar o deslocamento
-      da massa e identificar a amplitude inicial de soltura. O cronômetro
-      foi utilizado para registrar os tempos das oscilações.
-    </p>
-
-    <!-- FOTOGRAFIAS ORIGINAIS PRESERVADAS -->
-    <div class="graficos-grid">
-
-      <div class="grafico-card">
-        <img
-          class="grafico-imagem"
-          src="imagens/WhatsApp%20Image%202026-12-08%20at%2014.28.57%20%282%29.jpeg"
-          alt="Fotografia da montagem e preparação do sistema massa-mola">
-      </div>
-
-      <div class="grafico-card">
-        <img
-          class="grafico-imagem"
-          src="imagens/WhatsApp%20Image%202026-12-08%20at%2014.28.57%20%283%29.jpeg"
-          alt="Fotografia dos integrantes realizando as medições">
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- E. VARIÁVEIS -->
-<section id="variaveis" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">E — VARIÁVEIS DO EXPERIMENTO</span>
-    <h2>Variáveis do experimento</h2>
-
-    <div class="tabela-variaveis">
-
-      <div class="variavel-coluna">
-        <h3>Variável independente</h3>
-
-        <ul>
-          <li>Etapa 1: massa suspensa (m);</li>
-          <li>Etapa 2: constante elástica da mola (k);</li>
-          <li>Etapa 3: amplitude inicial de soltura (A₀).</li>
-        </ul>
-      </div>
-
-      <div class="variavel-coluna">
-        <h3>Variável dependente</h3>
-        <p>Período de oscilação (T).</p>
-      </div>
-
-      <div class="variavel-coluna">
-        <h3>Variáveis controladas</h3>
-
-        <ul>
-          <li>Etapa 1: constante elástica da mola (k) e amplitude inicial;</li>
-          <li>Etapa 2: massa suspensa (m) e amplitude inicial;</li>
-          <li>Etapa 3: massa suspensa (m) e constante elástica da mola (k).</li>
-        </ul>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- F. PROCEDIMENTO -->
-<section id="procedimento" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">F — PROCEDIMENTO EXPERIMENTAL</span>
-    <h2>Procedimento experimental</h2>
-
-    <h3>F.1 — Preparação do sistema</h3>
-
-    <p>
-      Inicialmente, montou-se o sistema massa-mola, fixando a mola
-      ao suporte rígido e estável. Em seguida, verificou-se se a mola
-      estava devidamente posicionada e livre para oscilar verticalmente.
-      As massas foram organizadas para serem acopladas à extremidade
-      inferior da mola durante a realização das medições.
-    </p>
-
-    <p>
-      A régua foi posicionada paralelamente ao sistema para permitir
-      a observação dos deslocamentos. A posição de equilíbrio estático
-      foi utilizada como referência para a determinação da amplitude inicial.
-    </p>
-
-    <h3>F.2 — Coleta de dados</h3>
-
-    <p>
-      A coleta de dados foi realizada em três etapas. Na primeira,
-      foram utilizadas diferentes massas suspensas, mantendo-se
-      a mesma mola e a amplitude inicial constante. Na segunda,
-      foram utilizadas molas com diferentes constantes elásticas,
-      mantendo-se fixa a massa suspensa e a amplitude inicial.
-      Na terceira, foram utilizadas diferentes amplitudes iniciais
-      de soltura, mantendo-se constantes a massa e a mola.
-    </p>
-
-    <p>
-      Em cada condição experimental, foram realizadas cinco repetições
-      independentes da cronometragem de dez oscilações completas.
-      Os tempos obtidos foram registrados e utilizados para calcular
-      o tempo médio, o período médio de oscilação e a dispersão
-      das medições.
-    </p>
-
-    <h3>F.3 — Cálculo do período médio</h3>
-
-    <p>
-      Como foram cronometradas dez oscilações completas em cada repetição,
-      o período de uma oscilação foi determinado dividindo-se o tempo
-      médio total por dez:
-    </p>
-
-    <div class="formula">T̄ = t̄ / 10</div>
-
-    <p>
-      O tempo médio das cinco repetições é calculado pela soma dos
-      tempos registrados dividida pelo número de medições:
-    </p>
-
-    <div class="formula">t̄ = (t₁ + t₂ + t₃ + t₄ + t₅) / 5</div>
-
-    <p>
-      A dispersão dos tempos totais foi estimada pela diferença entre
-      o maior e o menor tempo registrado:
-    </p>
-
-    <div class="formula">Dₜ = t máximo - t mínimo</div>
-
-    <p>
-      Como cada tempo corresponde a dez oscilações, a dispersão
-      correspondente ao período de uma oscilação é:
-    </p>
-
-    <div class="formula">Dₜ(período) = (t máximo - t mínimo) / 10</div>
-
-    <p>
-      Essa distinção permite apresentar corretamente a variação
-      dos tempos totais e a variação correspondente ao período individual.
-    </p>
-
-    <h3>F.4 — Procedimentos de segurança e cuidados práticos</h3>
-
-    <p>
-      Antes de iniciar as medições, deve-se verificar se o suporte
-      está firme e se a mola e as massas estão devidamente fixadas.
-      A montagem deve utilizar uma base estável, contrapeso,
-      garra de fixação ou ventosa adequada, conforme o equipamento disponível.
-    </p>
-
-    <ul>
-      <li>Utilizar proteção ocular durante a manipulação do sistema, conforme as orientações de segurança do laboratório.</li>
-      <li>Verificar a fixação do suporte, da mola e das massas antes de cada ensaio.</li>
-      <li>Não utilizar massas que ultrapassem o limite elástico da mola.</li>
-      <li>Não posicionar os pés diretamente abaixo das massas suspensas.</li>
-      <li>Evitar puxar a mola excessivamente durante a preparação das oscilações.</li>
-      <li>Interromper a medição caso ocorram oscilações laterais ou horizontais.</li>
-    </ul>
-
-    <p>
-      Para melhorar a precisão das medições, recomenda-se utilizar
-      um ponto de referência na posição de equilíbrio. O cronômetro
-      deve ser acionado e interrompido sempre que a massa passar pelo
-      mesmo ponto e no mesmo sentido, reduzindo as diferenças provocadas
-      pelo tempo de reação do operador.
-    </p>
-
-    <p>
-      Também é importante observar a leitura da régua na mesma direção
-      do marcador, evitando erros de paralaxe na determinação
-      da amplitude inicial.
-    </p>
-
-    <p>
-      Os cuidados específicos efetivamente utilizados durante a prática
-      devem corresponder à montagem e aos equipamentos empregados pelo grupo.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- G. RESULTADOS E TABELAS -->
-<section id="resultados" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">G — MEDIÇÕES E PREENCHIMENTO DE TABELAS</span>
-    <h2>Resultados experimentais</h2>
-
-    <p>
-      As medições foram organizadas em três etapas, variando uma
-      grandeza de cada vez e mantendo as demais condições controladas.
-      As tabelas apresentam os dados coletados e os resultados
-      processados, permitindo comparar as condições experimentais.
-    </p>
-
-    <!-- TABELA 1 -->
-    <div class="grupo-graficos">
-
-      <span class="etiqueta">G.1 — AQUISIÇÃO DE DADOS · ETAPA 1</span>
-
-      <h3>Tabela 1 — Dependência com a massa (m)</h3>
-
-      <p>
-        Dados experimentais obtidos com a mesma mola e amplitude
-        inicial de 2 cm, variando a massa suspensa.
-      </p>
-
-      <div class="grafico-card tabela-card">
-        <img
-          class="grafico-imagem"
-          src="imagens/WhatsApp%20Image%202026-12-08%20at%2014.26.39%20%284%29.jpeg"
-          alt="Tabela 1: dados experimentais da etapa 1">
-      </div>
-
-    </div>
-
-    <!-- TABELA 2 -->
-    <div class="grupo-graficos">
-
-      <span class="etiqueta">G.2 — AQUISIÇÃO DE DADOS · ETAPA 2</span>
-
-      <h3>Tabela 2 — Dependência com a constante elástica (k)</h3>
-
-      <p>
-        Dados experimentais obtidos mantendo a massa suspensa em
-        0,0502 kg e utilizando molas com diferentes constantes elásticas.
-      </p>
-
-      <div class="grafico-card tabela-card">
-        <img
-          class="grafico-imagem"
-          src="imagens/WhatsApp%20Image%202026-12-08%20at%2014.26.39%20%285%29.jpeg"
-          alt="Tabela 2: dados experimentais da etapa 2">
-      </div>
-
-    </div>
-
-    <!-- TABELA 3 -->
-    <div class="grupo-graficos">
-
-      <span class="etiqueta">G.3 — AQUISIÇÃO DE DADOS · ETAPA 3</span>
-
-      <h3>Tabela 3 — Dependência com a amplitude inicial (A₀)</h3>
-
-      <p>
-        Dados experimentais obtidos com mola 1 e massa de 0,030 kg,
-        variando a amplitude inicial de soltura.
-      </p>
-
-      <div class="grafico-card tabela-card">
-        <img
-          class="grafico-imagem"
-          src="imagens/WhatsApp%20Image%202026-12-08%20at%2014.26.39%20%286%29.jpeg"
-          alt="Tabela 3: dados experimentais da etapa 3">
-      </div>
-
-    </div>
-
-    <!-- PROBLEMAS E SOLUÇÕES -->
-    <div class="grupo-graficos">
-
-      <span class="etiqueta">G.4 — PROBLEMAS ENFRENTADOS E SOLUÇÕES ADOTADAS</span>
-
-      <h3>Variação nos tempos de medição</h3>
-
-      <p>
-        <strong>Problema:</strong> Em algumas medições, foram observadas
-        diferenças entre os tempos registrados para uma mesma condição
-        experimental. Essa variação pode estar relacionada ao tempo
-        de reação dos operadores durante o acionamento do cronômetro.
-      </p>
-
-      <p>
-        <strong>Ajuste adotado:</strong> Foram realizadas cinco medições
-        para cada condição experimental. Os valores registrados foram
-        utilizados para calcular o tempo médio, buscando reduzir
-        a influência de variações pontuais.
-      </p>
-
-      <h3>Limitação da amplitude de oscilação</h3>
-
-      <p>
-        <strong>Problema:</strong> Durante a terceira etapa, uma das
-        molas apresentou comportamento irregular ao atingir amplitudes
-        maiores, dificultando a realização de oscilações regulares.
-      </p>
-
-      <p>
-        <strong>Ajuste adotado:</strong> Foi realizada a substituição
-        da mola por outra que apresentasse condições adequadas para
-        suportar a amplitude estabelecida.
-      </p>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- H. ANÁLISE GRÁFICA -->
-<section id="analise-grafica" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">H — ANÁLISE GRÁFICA</span>
-    <h2>Análise gráfica</h2>
-
-    <p>
-      A análise gráfica permite visualizar as relações entre
-      as grandezas físicas envolvidas no sistema massa-mola,
-      facilitando a identificação de tendências e a comparação
-      dos resultados experimentais com o modelo teórico do MHS.
-    </p>
-
-    <p>
-      Os gráficos devem apresentar título, identificação das grandezas
-      nos eixos, unidades de medida e linha de tendência. Nas relações
-      linearizadas, a inclinação da reta permite determinar grandezas
-      físicas do sistema.
-    </p>
-
-    <!-- ETAPA 1 -->
-    <h3>H.1 — Dependência com a massa do corpo suspenso (m) · Etapa 1</h3>
-
-    <div class="graficos-grid">
-
-      <div class="grafico-card">
-
-        <h3>Período quadrático (T²) × Massa (m)</h3>
-
-        <img
-          class="grafico-imagem"
-          src="WhatsApp%20Image%202026-12-06%20at%2015.35.18%20%281%29.jpeg"
-          alt="Gráfico do período quadrático em função da massa">
-
-      </div>
-
-      <div class="grafico-card">
-
-        <h3>Período médio (T) × Massa (m)</h3>
-
-        <img
-          class="grafico-imagem"
-          src="WhatsApp%20Image%202026-12-06%20at%2015.35.18.jpeg"
-          alt="Gráfico do período médio em função da massa">
-
-      </div>
-
-    </div>
-
-    <p>
-      O gráfico T × m apresenta a tendência de crescimento do período
-      com o aumento da massa suspensa. Essa relação é curvilínea,
-      pois o período é proporcional à raiz quadrada da massa.
-    </p>
-
-    <p>
-      O gráfico T² × m permite linearizar essa relação. Sua inclinação
-      representa 4π²/k. Assim, a constante elástica experimental pode
-      ser calculada por:
-    </p>
-
-    <div class="formula">k experimental = 4π² / inclinação</div>
-
-    <!-- ETAPA 2 -->
-    <h3>H.2 — Dependência com a constante elástica da mola (k) · Etapa 2</h3>
-
-    <div class="graficos-grid">
-
-      <div class="grafico-card">
-
-        <h3>Período médio (T) × Constante elástica (k)</h3>
-
-        <img
-          class="grafico-imagem"
-          src="WhatsApp%20Image%202026-12-06%20at%2014.59.05.jpeg"
-          alt="Gráfico do período médio em função da constante elástica">
-
-      </div>
-
-      <div class="grafico-card">
-
-        <h3>Período quadrático (T²) × Razão inversa (1/k)</h3>
-
-        <img
-          class="grafico-imagem"
-          src="WhatsApp%20Image%202026-12-06%20at%2014.59.15.jpeg"
-          alt="Gráfico do período quadrático em função do inverso da constante elástica">
-
-      </div>
-
-    </div>
-
-    <p>
-      O gráfico T × k apresenta a tendência de diminuição do período
-      conforme a constante elástica aumenta. Isso ocorre porque molas
-      mais rígidas exercem uma força restauradora maior para um mesmo
-      deslocamento.
-    </p>
-
-    <p>
-      O gráfico T² × 1/k apresenta uma relação linear prevista pelo modelo
-      teórico. Sua inclinação corresponde a 4π²m, permitindo determinar
-      a massa experimental:
-    </p>
-
-    <div class="formula">m experimental = inclinação / 4π²</div>
-
-    <!-- ETAPA 3 -->
-    <h3>H.3 — Dependência com a amplitude inicial de soltura · Etapa 3</h3>
-
-    <div class="grafico-card">
-
-      <h3>Razão Tₐ₀/T₀ × Amplitude inicial (A₀)</h3>
-
-      <img
-        class="grafico-imagem"
-        src="imagens/WhatsApp%20Image%202026-12-08%20at%2014.26.39%20%287%29.jpeg"
-        alt="Gráfico da razão entre os períodos em função da amplitude inicial">
-
-      <p class="grafico-legenda">
-        Comparação da razão entre os períodos para diferentes amplitudes iniciais.
-      </p>
-
-    </div>
-
-    <p>
-      Na terceira etapa, a razão entre os períodos foi analisada
-      em função da amplitude inicial. De acordo com o modelo ideal,
-      espera-se que essa razão permaneça próxima de 1,0, indicando
-      que a amplitude não altera significativamente o período.
-    </p>
-
-    <p>
-      A referência utilizada é o período médio obtido para a menor
-      amplitude, A₀ = 2,0 cm. As demais medições são comparadas
-      com esse valor de referência.
-    </p>
-
-    <!-- REGISTRO EM VÍDEO -->
-    <div class="grupo-graficos">
-
-      <span class="etiqueta">REGISTRO EM VÍDEO</span>
-
-      <h3>Realização do experimento</h3>
-
-      <p>
-        O vídeo a seguir registra a realização da prática experimental,
-        mostrando a montagem do sistema massa-mola e a execução
-        das medições pelo grupo.
-      </p>
-
-      <div class="video-card">
-
-        <video controls preload="metadata">
-          <source
-            src="imagens/WhatsApp%20Video%202026-12-08%20at%2014.29.03.mp4"
-            type="video/mp4">
-
-          Seu navegador não conseguiu reproduzir este vídeo.
-        </video>
-
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- I. DISCUSSÃO -->
-<section id="discussao" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">I — DISCUSSÃO DOS RESULTADOS</span>
-    <h2>Discussão dos resultados</h2>
-
-    <h3>1. Influência da massa</h3>
-
-    <p>
-      Na primeira etapa do experimento, investigou-se a relação entre
-      a massa do corpo suspenso e o período de oscilação, mantendo-se
-      a mesma mola e, consequentemente, sua constante elástica.
-      Os resultados demonstraram que o aumento da massa provocou
-      um aumento progressivo do período médio, que passou de
-      aproximadamente 0,5254 s, para a menor massa utilizada
-      (0,0101 kg), para 0,8662 s, na maior massa (0,0504 kg).
-    </p>
-
-    <p>
-      Esse comportamento está de acordo com o modelo teórico,
-      segundo o qual o período de oscilação é proporcional à raiz
-      quadrada da massa suspensa. Dessa forma, quanto maior a massa
-      acoplada à mola, maior será o tempo necessário para completar
-      uma oscilação.
-    </p>
-
-    <p>
-      A análise do gráfico T² × m permite aprofundar essa comparação,
-      pois a inclinação da reta representa 4π²/k. A partir desse
-      coeficiente angular, é possível obter a constante elástica
-      experimental da mola e compará-la com o valor de referência.
-    </p>
-
-    <h3>2. Influência da constante elástica da mola</h3>
-
-    <p>
-      Na segunda etapa do experimento, investigou-se a influência
-      da constante elástica da mola sobre o período de oscilação,
-      mantendo-se a massa suspensa constante em 0,0502 kg.
-      Para isso, foram utilizadas cinco molas com diferentes
-      constantes elásticas.
-    </p>
-
-    <p>
-      De acordo com o modelo teórico do Movimento Harmônico Simples,
-      o período de oscilação é inversamente proporcional à raiz
-      quadrada da constante elástica. Dessa forma, espera-se que
-      molas com maiores constantes elásticas apresentem menores
-      períodos de oscilação.
-    </p>
-
-    <p>
-      Os resultados experimentais demonstraram, de maneira geral,
-      essa tendência. A primeira mola, com constante elástica de
-      2,25 N/m, apresentou período médio de 0,8894 s, enquanto
-      a quinta mola, com constante elástica de 15,00 N/m, apresentou
-      período de 0,3738 s.
-    </p>
-
-    <p>
-      Entretanto, foram observadas algumas divergências,
-      especialmente na comparação entre a segunda e a terceira mola.
-      Essa diferença pode estar relacionada a incertezas experimentais,
-      características individuais das molas ou possíveis imprecisões
-      nas medições.
-    </p>
-
-    <p>
-      O gráfico T² × 1/k permite verificar a relação linear prevista
-      pelo modelo. A inclinação da reta corresponde a 4π²m,
-      possibilitando estimar a massa experimental e compará-la
-      com a massa utilizada na montagem.
-    </p>
-
-    <h3>3. Influência da amplitude inicial</h3>
-
-    <p>
-      Na terceira etapa, investigou-se a influência da amplitude
-      inicial de soltura sobre o período de oscilação, utilizando
-      uma massa de 0,030 kg e mantendo a mesma mola. As amplitudes
-      foram variadas entre 2 cm e 12 cm, enquanto os períodos médios
-      permaneceram próximos, apresentando valores entre
-      aproximadamente 0,694 s e 0,716 s.
-    </p>
-
-    <p>
-      A pequena variação observada indica que a amplitude inicial
-      exerceu pouca influência sobre o período de oscilação dentro
-      do intervalo investigado. Esse resultado está de acordo
-      com o modelo teórico do Movimento Harmônico Simples,
-      no qual o período de um sistema massa-mola ideal depende
-      da massa suspensa e da constante elástica da mola,
-      não sendo diretamente influenciado pela amplitude.
-    </p>
-
-    <p>
-      As pequenas diferenças entre os períodos registrados podem
-      estar relacionadas às incertezas experimentais e às limitações
-      dos instrumentos e procedimentos de medição.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- J. INCERTEZAS -->
-<section id="incertezas" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">J — INCERTEZAS CONSIDERADAS</span>
-    <h2>Discussão das fontes de erro</h2>
-
-    <p>
-      Durante a realização do experimento, algumas fontes de incerteza
-      podem ter influenciado os resultados obtidos. Essas limitações
-      devem ser consideradas na interpretação dos gráficos e na
-      comparação entre os valores experimentais e teóricos.
-    </p>
-
-    <h3>1. Tempo de reação do operador</h3>
-
-    <p>
-      O acionamento e a interrupção manual do cronômetro dependem
-      do tempo de reação de quem realiza a medição. Pequenos atrasos
-      podem provocar diferenças entre os tempos registrados.
-      A cronometragem de dez oscilações e a realização de cinco
-      repetições ajudam a reduzir a influência de variações pontuais.
-    </p>
-
-    <h3>2. Erro de paralaxe na leitura da amplitude</h3>
-
-    <p>
-      A leitura da posição da massa na régua pode apresentar diferenças
-      quando o observador não está alinhado com o marcador. Esse erro
-      interfere na determinação da amplitude inicial e pode dificultar
-      a comparação entre os diferentes ensaios da terceira etapa.
-    </p>
-
-    <h3>3. Oscilações laterais</h3>
-
-    <p>
-      O movimento lateral da massa pode alterar a trajetória esperada
-      e interferir na regularidade das oscilações. O modelo estudado
-      considera principalmente o movimento vertical, portanto,
-      movimentos em outras direções representam uma limitação
-      experimental.
-    </p>
-
-    <h3>4. Massa própria da mola</h3>
-
-    <p>
-      O modelo teórico utilizado considera a massa da mola desprezível.
-      Na prática, a mola possui massa própria e pode contribuir para
-      o comportamento dinâmico do sistema, provocando diferenças
-      em relação ao período previsto pela equação ideal.
-    </p>
-
-    <h3>5. Resistência do ar e dissipação de energia</h3>
-
-    <p>
-      A resistência do ar e o atrito interno dos materiais podem
-      provocar dissipação de energia durante a oscilação. Como
-      consequência, o movimento real pode apresentar diferenças
-      em relação ao comportamento harmônico ideal.
-    </p>
-
-    <h3>6. Limitações da mola</h3>
-
-    <p>
-      Quando a deformação da mola se aproxima ou ultrapassa seu
-      limite elástico, a relação entre força e deformação pode
-      deixar de ser linear. Nessa condição, o modelo de Hooke
-      pode não descrever adequadamente o movimento.
-    </p>
-
-    <h3>Estimativa da dispersão experimental</h3>
-
-    <p>
-      Para avaliar a variação dos resultados, foram realizadas
-      cinco repetições de cronometragem para cada condição experimental.
-      A dispersão dos tempos totais foi determinada pela diferença
-      entre o maior e o menor valor registrado.
-    </p>
-
-    <div class="formula">Dₜ = t máximo - t mínimo</div>
-
-    <p>
-      Para expressar essa variação em relação ao período de uma
-      oscilação, a diferença deve ser dividida por dez:
-    </p>
-
-    <div class="formula">Dₜ = (t máximo - t mínimo) / 10</div>
-
-    <p>
-      A dispersão indica a variabilidade entre as medições, mas não
-      representa, isoladamente, todas as fontes de incerteza do experimento.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- K. CONCLUSÃO -->
-<section id="conclusao" class="secao">
-
-  <div class="secao-conteudo">
-
-    <span class="etiqueta">K — CONCLUSÃO</span>
-    <h2>Conclusão</h2>
-
-    <p>
-      O experimento teve como objetivo investigar a influência da
-      massa suspensa, da constante elástica da mola e da amplitude
-      inicial sobre o período de oscilação de um sistema massa-mola,
-      relacionando os resultados obtidos com o modelo teórico
-      do Movimento Harmônico Simples.
-    </p>
-
-    <p>
-      Na primeira etapa, verificou-se que o aumento da massa suspensa
-      provocou o aumento do período de oscilação. Esse comportamento
-      confirma a previsão teórica de que o período é proporcional
-      à raiz quadrada da massa, quando a constante elástica permanece
-      constante.
-    </p>
-
-    <p>
-      Na segunda etapa, observou-se uma tendência geral de diminuição
-      do período com o aumento da constante elástica. Isso demonstra
-      que molas mais rígidas apresentam oscilações mais rápidas.
-      Entretanto, algumas diferenças entre os resultados experimentais
-      e o comportamento teórico esperado foram identificadas,
-      demonstrando uma concordância parcial nessa etapa.
-    </p>
-
-    <p>
-      Na terceira etapa, constatou-se que a variação da amplitude
-      inicial de 2 cm a 12 cm provocou apenas pequenas alterações
-      no período, que permaneceu aproximadamente constante.
-      Esse resultado está de acordo com a previsão teórica de
-      isocronismo para um sistema massa-mola ideal.
-    </p>
-
-    <p>
-      As diferenças entre os valores experimentais e teóricos podem
-      estar relacionadas ao tempo de reação dos operadores, à
-      imprecisão das leituras, às oscilações laterais, à massa
-      própria da mola e à resistência do ar.
-    </p>
-
-    <p>
-      Portanto, os resultados obtidos demonstraram que as relações
-      entre massa, constante elástica e período de oscilação são,
-      em geral, compatíveis com o modelo teórico do Movimento
-      Harmônico Simples, embora algumas divergências experimentais
-      tenham sido observadas.
-    </p>
-
-    <p>
-      A análise das inclinações dos gráficos linearizados também
-      permite determinar experimentalmente a constante elástica
-      da mola e a massa suspensa, possibilitando comparar os
-      parâmetros obtidos com os valores de referência utilizados
-      na montagem experimental.
-    </p>
-
-  </div>
-</section>
-
-</main>
-
-
-<!-- RODAPÉ -->
-<footer>
-
-  <p>MASSA-MOLA · Projeto Experimental de Física</p>
-
-  <p>
-    Instituto Federal de Mato Grosso do Sul — Campus Três Lagoas · 2026
-  </p>
-
-  <p>1º ano do Ensino Médio — INFO2A</p>
-
-</footer>
-
-<script src="script.js"></script>
-
-</body>
-</html>
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --fundo: #F4F1EA;
+    --fundo-secundario: #EAE6DD;
+    --cartao: #FFFFFF;
+    --azul: #263A4A;
+    --verde: #A6B8B0;
+    --verde-escuro: #71877E;
+    --grafite: #343B40;
+    --texto-secundario: #737A7B;
+    --linha: #DADBD5;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--grafite);
+    font-family: 'Lato', sans-serif;
+    line-height: 1.8;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 5%;
+    background-color: var(--fundo);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--linha);
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: var(--azul);
+    font-family: 'Manrope', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--verde-escuro);
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+}
+
+header nav a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: var(--verde-escuro);
+}
+
+
+/* INÍCIO */
+
+.hero {
+    min-height: 85vh;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+    background-color: var(--fundo);
+}
+
+.hero-texto {
+    flex: 1;
+    max-width: 620px;
+}
+
+.etiqueta {
+    color: var(--verde-escuro);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.hero h1 {
+    color: var(--azul);
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(35px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: var(--verde-escuro);
+}
+
+.hero p {
+    color: var(--texto-secundario);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 540px;
+}
+
+.identificacao {
+    margin-top: 22px;
+    font-size: 14px !important;
+}
+
+.integrantes {
+    margin-top: 15px;
+}
+
+.integrantes p {
+    font-size: 14px;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 14px 27px;
+    background-color: var(--azul);
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--verde-escuro);
+    transform: translateY(-3px);
+}
+
+
+/* ILUSTRAÇÃO MASSA-MOLA */
+
+.hero-visual {
+    flex: 1;
+    max-width: 420px;
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fundo-secundario);
+    border-radius: 50%;
+}
+
+.suporte {
+    width: 260px;
+    height: 350px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.suporte::before {
+    content: "";
+    width: 250px;
+    height: 10px;
+    flex-shrink: 0;
+    background: linear-gradient(
+        180deg,
+        #D7DCD8,
+        #82918C,
+        #455A59
+    );
+    border-radius: 5px;
+    box-shadow: 0 5px 12px #263A4A20;
+    position: relative;
+    z-index: 2;
+}
+
+.conjunto-mola {
+    width: 100px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform-origin: top center;
+    animation: sistemaOscilar 2.5s ease-in-out infinite;
+}
+
+.mola {
+    width: 80px;
+    height: 190px;
+    overflow: visible;
+    flex-shrink: 0;
+}
+
+.peso {
+    width: 85px;
+    height: 70px;
+    border-radius: 8px;
+    background: linear-gradient(
+        135deg,
+        #D7E0D9,
+        #829B91,
+        #455D57
+    );
+    border: 1px solid var(--verde-escuro);
+    box-shadow: 0 8px 20px #263A4A30;
+    position: relative;
+}
+
+.peso::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: 12px;
+    height: 48px;
+    background: #FFFFFF35;
+    border-radius: 5px;
+}
+
+.peso::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 12px;
+    width: 60px;
+    height: 5px;
+    background: #344D46;
+    border-radius: 0 0 5px 5px;
+}
+
+@keyframes sistemaOscilar {
+    0%, 100% {
+        transform: translateY(-8px);
+    }
+
+    50% {
+        transform: translateY(12px);
+    }
+}
+
+
+/* SEÇÕES */
+
+.secao {
+    min-height: 80vh;
+    padding: 95px 10%;
+    background-color: var(--fundo);
+    border-top: 1px solid var(--linha);
+}
+
+.secao:nth-of-type(even) {
+    background-color: var(--fundo-secundario);
+}
+
+.secao-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.secao h2 {
+    color: var(--azul);
+    font-family: 'Manrope', sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 18px 0 35px;
+}
+
+.secao h3 {
+    color: var(--azul);
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 38px 0 16px;
+}
+
+.secao h4 {
+    color: var(--verde-escuro);
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    margin: 25px 0 12px;
+}
+
+.secao p {
+    color: var(--grafite);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.secao ul,
+.secao ol {
+    color: var(--grafite);
+    padding-left: 25px;
+    margin: 18px 0 28px;
+}
+
+.secao li {
+    padding-left: 5px;
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+.secao li::marker {
+    color: var(--verde-escuro);
+}
+
+
+/* PERGUNTA INVESTIGATIVA */
+
+.pergunta-investigativa {
+    margin: 40px 0;
+    padding: 30px 35px;
+    background-color: var(--cartao);
+    border-left: 5px solid var(--verde-escuro);
+    border-radius: 5px;
+    box-shadow: 0 5px 20px #263A4A08;
+}
+
+.pergunta-investigativa span {
+    color: var(--verde-escuro);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.pergunta-investigativa h3 {
+    color: var(--azul);
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 12px 0 0;
+}
+
+
+/* FÓRMULAS */
+
+.formula {
+    margin: 28px 0;
+    padding: 26px;
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 6px;
+    color: var(--azul);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    overflow-x: auto;
+}
+
+
+/* IMAGENS E DIAGRAMAS */
+
+.diagrama,
+.imagem-figura {
+    width: 100%;
+    margin: 35px 0;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+}
+
+.imagem-figura img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+figcaption {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 15px;
+    text-align: center;
+}
+
+
+/* VARIÁVEIS */
+
+.tabela-variaveis {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.variavel-coluna {
+    padding: 28px;
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.variavel-coluna:hover {
+    transform: translateY(-4px);
+    border-color: var(--verde);
+    box-shadow: 0 8px 25px #263A4A0D;
+}
+
+.variavel-coluna h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.variavel-coluna p {
+    font-size: 15px;
+}
+
+
+/* RESULTADOS */
+
+.grupo-graficos {
+    margin-top: 65px;
+}
+
+.grupo-graficos > .etiqueta {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.grupo-graficos > h3 {
+    margin-top: 12px;
+}
+
+.grupo-graficos > p {
+    max-width: 850px;
+}
+
+
+/* TABELAS */
+
+.tabela-scroll {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0 45px;
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px #263A4A08;
+}
+
+.tabela-dados {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    background-color: var(--cartao);
+    font-size: 13px;
+    text-align: center;
+}
+
+.tabela-dados thead {
+    background-color: var(--azul);
+    color: white;
+}
+
+.tabela-dados th {
+    padding: 16px 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    border: 1px solid #526575;
+}
+
+.tabela-dados td {
+    padding: 13px 12px;
+    border: 1px solid var(--linha);
+    color: var(--grafite);
+    white-space: nowrap;
+}
+
+.tabela-dados tbody tr:nth-child(even) {
+    background-color: #F4F6F3;
+}
+
+.tabela-dados tbody tr:hover {
+    background-color: #EAEFEA;
+}
+
+.tabela-dados th:first-child,
+.tabela-dados td:first-child {
+    font-weight: 700;
+}
+
+
+/* GRÁFICOS */
+
+.graficos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+    align-items: stretch;
+}
+
+.grafico-card {
+    min-width: 0;
+    padding: 25px;
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #263A4A08;
+    transition: 0.3s;
+}
+
+.grafico-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px #263A4A12;
+}
+
+.grafico-card h3 {
+    margin: 0 0 20px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Imagens dos gráficos e das tabelas */
+
+.grafico-card img,
+.grafico-imagem {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 550px;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 6px;
+    margin: 0 auto;
+}
+
+/* Tabelas fotografadas podem ocupar mais altura */
+
+.tabela-card img {
+    max-height: none;
+}
+
+/* Gráficos feitos com canvas */
+
+.grafico-card canvas {
+    width: 100% !important;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 220px;
+}
+
+.grafico-legenda {
+    color: var(--texto-secundario) !important;
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+    margin-top: 18px !important;
+    margin-bottom: 0 !important;
+    text-align: left !important;
+}
+
+
+/* VÍDEOS */
+
+.video-card {
+    width: 100%;
+    padding: 25px;
+    background-color: var(--cartao);
+    border: 1px solid var(--linha);
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #263A4A08;
+}
+
+.video-card video,
+.grafico-card video {
+    width: 100%;
+    max-height: 550px;
+    display: block;
+    background-color: #1B252C;
+    border-radius: 9px;
+    object-fit: contain;
+}
+
+.video-card video:focus,
+.grafico-card video:focus {
+    outline: 2px solid var(--verde-escuro);
+    outline-offset: 3px;
+}
+
+
+/* FOTOGRAFIAS */
+
+figure.grafico-card {
+    margin: 0;
+}
+
+.grafico-card img {
+    transition: 0.3s;
+}
+
+.grafico-card img:hover {
+    opacity: 0.96;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    padding: 40px 10%;
+    background-color: var(--azul);
+    color: #FFFFFF;
+    text-align: center;
+}
+
+footer p {
+    color: #EAE6DD;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    header {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 75px 6%;
+        gap: 30px;
+    }
+
+    .hero-visual {
+        max-width: 350px;
+        height: 350px;
+    }
+
+    .secao {
+        padding: 80px 7%;
+    }
+
+    .tabela-variaveis {
+        grid-template-columns: 1fr;
+    }
+
+    .tabela-dados {
+        font-size: 12px;
+    }
+}
+
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+
+    html {
+        scroll-padding-top: 180px;
+    }
+
+    header {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 10px 15px;
+    }
+
+    header nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 65px 7%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-visual {
+        width: 100%;
+        height: 330px;
+        border-radius: 12px;
+    }
+
+    .suporte {
+        transform: scale(0.85);
+    }
+
+    .secao {
+        min-height: auto;
+        padding: 65px 7%;
+    }
+
+    .secao h2 {
+        font-size: 27px;
+    }
+
+    .secao h3 {
+        font-size: 19px;
+    }
+
+    .secao p {
+        font-size: 15px;
+    }
+
+    .pergunta-investigativa {
+        padding: 22px;
+    }
+
+    .formula {
+        padding: 20px;
+        font-size: 15px;
+    }
+
+    .grafico-card,
+    .video-card {
+        padding: 17px;
+    }
+
+    .graficos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grafico-card canvas {
+        min-height: 200px;
+    }
+
+    .grafico-card video,
+    .video-card video {
+        max-height: 350px;
+    }
+
+    .grafico-card img,
+    .grafico-imagem {
+        max-height: 450px;
+    }
+
+    .tabela-card img {
+        max-height: none;
+    }
+
+    .tabela-scroll {
+        margin: 20px 0 35px;
+    }
+
+    .tabela-dados {
+        min-width: 1000px;
+        font-size: 11px;
+    }
+
+    .tabela-dados th,
+    .tabela-dados td {
+        padding: 10px 8px;
+    }
+
+    footer {
+        padding: 30px 7%;
+    }
+}
+
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
